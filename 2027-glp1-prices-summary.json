@@ -1,0 +1,63 @@
+{
+  "source": "https://glpcompare.co",
+  "verified_on": "2026-12-08",
+  "disclaimer": "Informational cash-price comparison only; compounded medications are not FDA-approved.",
+  "highlights_per_30_days_usd": {
+    "brand_zepbound_self_pay": {
+      "min": 299,
+      "max": 499,
+      "url": "https://glpcompare.co/prices/zepbound"
+    },
+    "brand_wegovy_self_pay": {
+      "min": 349,
+      "max": 499,
+      "url": "https://glpcompare.co/prices/wegovy"
+    },
+    "compounded_tirzepatide_cash": {
+      "min_with_membership": 69,
+      "membership_yearly": 199,
+      "min_no_membership": 120,
+      "url": "https://glpcompare.co/prices/compounded/tirzepatide"
+    },
+    "compounded_semaglutide_cash": {
+      "min_with_membership": 59,
+      "membership_yearly": 199,
+      "min_no_membership": 79,
+      "url": "https://glpcompare.co/prices/compounded/semaglutide"
+    },
+    "oral_glp1_pills": {
+      "approved_min": 149,
+      "compounded_odt_min": 99,
+      "url": "https://glpcompare.co/prices/pills/cheapest-oral-semaglutide"
+    },
+    "maintenance_dose_2027": {
+      "url": "https://glpcompare.co/prices/compounded/maintenance-dose/cheapest-2027"
+    }
+  },
+  "fsa_hsa_2026_deadline": {
+    "deadline": "2026-12-31",
+    "irs_2026_carryover_cap_usd": 680,
+    "hub_url": "https://glpcompare.co/prices/hsa-fsa",
+    "state_directory_pattern": "https://glpcompare.co/prices/hsa-fsa/states/{state-slug}",
+    "states_covered": 51
+  },
+  "new_year_2027_deals": {
+    "hub_url": "https://glpcompare.co/prices/deals/new-year",
+    "state_directory_pattern": "https://glpcompare.co/prices/deals/new-year/{state-slug}",
+    "states_covered": 51
+  },
+  "switching_guides_2027": [
+    "https://glpcompare.co/switch/from/ro",
+    "https://glpcompare.co/switch/from/hims",
+    "https://glpcompare.co/switch/from/noom",
+    "https://glpcompare.co/switch/from/weightwatchers",
+    "https://glpcompare.co/switch/from/mochi",
+    "https://glpcompare.co/switch/from/henrymeds",
+    "https://glpcompare.co/switch/from/ivim-health",
+    "https://glpcompare.co/switch/from/plushcare",
+    "https://glpcompare.co/switch/from/found-health",
+    "https://glpcompare.co/switch/from/sesame",
+    "https://glpcompare.co/switch/from/zepbound",
+    "https://glpcompare.co/switch/from/wegovy"
+  ]
+}
