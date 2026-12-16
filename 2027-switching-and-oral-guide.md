@@ -21,6 +21,9 @@ Direct links to verified 2027 comparison pages maintained daily by [GLPcompare](
 
 ## 2. Oral GLP-1 Pills, Tablets & Drops (2027 Cash Prices)
 
+- [Oral vs Injectable GLP-1 Cash Prices 2027](https://glpcompare.co/prices/pills/oral-vs-injectable)
+- [January 2027 First-Month GLP-1 Promos & Cash Prices Guide](https://glpcompare.co/blog/january-2027-first-month-glp-1-promos-and-cash-prices)
+- [6-Month True-Cost & Dose-Escalation Calculator](https://glpcompare.co/cost/6-month-calculator)
 - [Cheapest Oral Semaglutide 2027 (ODT Tablets & Drops)](https://glpcompare.co/prices/pills/cheapest-oral-semaglutide)
 - [Cheapest Oral Tirzepatide 2027 (Sublingual Tablets & Drops)](https://glpcompare.co/prices/pills/cheapest-oral-tirzepatide)
 - [Wegovy Pill vs Compounded Oral Semaglutide 2027](https://glpcompare.co/prices/pills/wegovy-pill-vs-compounded-oral)
