@@ -1,11 +1,11 @@
 {
   "source": "https://glpcompare.co",
-  "verified_on": "2026-12-08",
+  "verified_on": "2026-12-16",
   "disclaimer": "Informational cash-price comparison only; compounded medications are not FDA-approved.",
   "highlights_per_30_days_usd": {
     "brand_zepbound_self_pay": {
       "min": 299,
-      "max": 499,
+      "max": 449,
       "url": "https://glpcompare.co/prices/zepbound"
     },
     "brand_wegovy_self_pay": {
@@ -16,13 +16,13 @@
     "compounded_tirzepatide_cash": {
       "min_with_membership": 69,
       "membership_yearly": 199,
-      "min_no_membership": 120,
+      "min_no_membership": 118,
       "url": "https://glpcompare.co/prices/compounded/tirzepatide"
     },
     "compounded_semaglutide_cash": {
       "min_with_membership": 59,
       "membership_yearly": 199,
-      "min_no_membership": 79,
+      "min_no_membership": 78,
       "url": "https://glpcompare.co/prices/compounded/semaglutide"
     },
     "oral_glp1_pills": {
@@ -32,6 +32,13 @@
     },
     "maintenance_dose_2027": {
       "url": "https://glpcompare.co/prices/compounded/maintenance-dose/cheapest-2027"
+    },
+    "oral_vs_injectable_2027": {
+      "url": "https://glpcompare.co/prices/pills/oral-vs-injectable",
+      "fda_pill_min": 149,
+      "compounded_oral_min": 99,
+      "compounded_sema_injection_no_membership_min": 78,
+      "compounded_tirz_injection_no_membership_min": 118
     }
   },
   "fsa_hsa_2026_deadline": {
@@ -59,5 +66,17 @@
     "https://glpcompare.co/switch/from/sesame",
     "https://glpcompare.co/switch/from/zepbound",
     "https://glpcompare.co/switch/from/wegovy"
-  ]
+  ],
+  "catalog_counts": {
+    "prices": 1395,
+    "sellers": 543
+  },
+  "january_2027_resources": {
+    "first_month_promos_guide": "https://glpcompare.co/blog/january-2027-first-month-glp-1-promos-and-cash-prices",
+    "six_month_true_cost_calculator": "https://glpcompare.co/cost/6-month-calculator",
+    "price_changes_2027": "https://glpcompare.co/prices/price-changes-2027",
+    "provider_trust_ratings": "https://glpcompare.co/providers/ratings",
+    "irs_2027_fsa_limit_usd": 3500,
+    "irs_2027_fsa_carryover_cap_usd": 700
+  }
 }
