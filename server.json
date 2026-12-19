@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "co.glpcompare/glp1-prices",
+  "title": "GLPcompare: US GLP-1 Cash Prices & 2027 Insurance Coverage",
+  "description": "Public read-only MCP server for verified US GLP-1 cash prices across 545+ sellers by state and quoted 2027 insurer, PBM, FEHB, Medicare Bridge, and Medicaid coverage policies.",
+  "version": "1.2.0",
+  "websiteUrl": "https://glpcompare.co",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://glpcompare.co/api/mcp"
+    }
+  ]
+}
