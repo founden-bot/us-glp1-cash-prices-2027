@@ -1,5 +1,7 @@
 # US GLP-1 Self-Pay Cash Prices, Brand vs Compounded, Oral Pills & 2027 Clinic Switching Reference
 
+> **January 1, 2027 Insurance Reset & Formulary Exclusions:** See [`2027-us-glp1-insurance-reset-and-exclusions.md`](./2027-us-glp1-insurance-reset-and-exclusions.md), [`glp1-plan-coverage-2027.csv`](./glp1-plan-coverage-2027.csv) (175 quoted US insurer/PBM/FEHB/Medicare/Medicaid policies), and [`glp1-cash-by-state-2027.csv`](./glp1-cash-by-state-2027.csv) (50-state cash price floors), or check your employer live at https://glpcompare.co/insurance/employers.
+
 Verified US self-pay (cash) prices for brand-name and compounded GLP-1 medications (tirzepatide and semaglutide), LillyDirect Zepbound vials vs compounded tirzepatide by dose, oral GLP-1 pills vs weekly injections, and clinic-switching dose-transfer policies — maintained daily by [GLPcompare](https://glpcompare.co).
 
 *Snapshot date: 2026-12-19 (1,410 priced self-pay listings tracked across 545 US sellers). All cash prices are read directly from each clinic or manufacturer website without insurance. Compounded GLP-1 medications are not FDA-approved.*
