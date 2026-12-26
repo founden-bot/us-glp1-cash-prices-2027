@@ -24,7 +24,7 @@ Verified US self-pay (cash) prices for brand-name and compounded GLP-1 medicatio
 | **Compounded Semaglutide** (not FDA-approved) | From $59/mo (with annual fee) or $69 to $77/mo no-membership · Median $175/mo | [Compounded semaglutide prices](https://glpcompare.co/prices/compounded/semaglutide) · [No-membership clinics](https://glpcompare.co/prices/no-membership-fee) |
 | **2027 Deductible Reset & Formulary Drops** | Compare Jan 1 deductible + copay vs cash-pay & 2027 IRS HSA limits ($4,500 self / $9,000 family) | [2027 Deductible Reset Calculator](https://glpcompare.co/insurance/glp-1-deductible-reset) · [Lost coverage guide](https://glpcompare.co/prices/lost-coverage) |
 | **HSA / FSA & Letter of Medical Necessity** | Clinics accepting HSA/FSA cards or issuing itemized receipts and LMN documentation | [HSA/FSA clinics](https://glpcompare.co/prices/hsa-fsa) · [HSA/FSA LMN guide](https://glpcompare.co/prices/hsa-fsa/letter-of-medical-necessity) |
-| **Maintenance & Microdosing (2027)** | Biweekly and low-dose maintenance plans after reaching goal weight | [Maintenance dosing](https://glpcompare.co/prices/compounded/maintenance-dose) · [Fast shipping clinics](https://glpcompare.co/prices/fast-shipping) |
+| **Maintenance & Microdosing (2027)** | Biweekly and low-dose maintenance plans after reaching goal weight | [Maintenance dosing](https://glpcompare.co/prices/compounded/tirzepatide/maintenance-dose) · [Fast shipping clinics](https://glpcompare.co/prices/fast-shipping) |
 
 ---
 
