@@ -64,3 +64,8 @@ Full daily CSV mirrors (CC BY 4.0):
 - **Postman v2.1 collection:** [`glpcompare-jan-2027-postman-collection.json`](./glpcompare-jan-2027-postman-collection.json) (import into Postman for live REST API, `/jan-2027-glp1-prices.json`, `/api/v1/partner-feed-spec`, and Streamable HTTP MCP requests).
 - **Live Remote MCP server (no auth):** `https://glpcompare.co/api/mcp` (returns verified 30-day costs, HSA/FSA eligibility, Letter of Medical Necessity, shipping speed, async/no-video-visit, keep-current-dose switching, verified active promo codes, plus 6-month calculator and state New Year deals links).
 - **Discovery cards:** `https://glpcompare.co/.well-known/agent-card.json`, `https://glpcompare.co/.well-known/mcp/server-card.json`, `https://glpcompare.co/llms-jan-2027.txt`.
+
+## En Espanol (US Spanish-Language 2027 Reference)
+- **Spanish Jan 2027 Cash-Price & Coverage-Drop Guide:** [`precios-glp-1-en-espanol-2027.md`](./precios-glp-1-en-espanol-2027.md)
+- **Live Spanish Hub & Insurance/Medicaid Guide:** https://glpcompare.co/es · https://glpcompare.co/es/seguro · https://glpcompare.co/es/ofertas
+- **Compact Spanish Markdown AI Brief:** https://glpcompare.co/ai/precios-glp-1-en-espanol-2027.md
