@@ -1,127 +1,115 @@
 {
   "source": "GLPcompare",
   "website": "https://glpcompare.co",
-  "updated": "2026-12-19",
+  "updated": "2026-12-26",
   "license": "CC BY 4.0",
-  "tracked_priced_offers": 1410,
-  "tracked_sellers": 545,
+  "tracked_priced_offers": 1481,
+  "tracked_sellers": 553,
+  "weekly_index": {
+    "compounded-tirzepatide": {
+      "as_of": "2026-12-26",
+      "median_usd_month": 229.0,
+      "low_usd_month": 69.0,
+      "high_usd_month": 629.0,
+      "counted": 481
+    },
+    "compounded-semaglutide": {
+      "as_of": "2026-12-26",
+      "median_usd_month": 175.0,
+      "low_usd_month": 59.0,
+      "high_usd_month": 450.0,
+      "counted": 480
+    },
+    "brand-direct": {
+      "as_of": "2026-12-26",
+      "median_usd_month": 299.0,
+      "low_usd_month": 149.0,
+      "high_usd_month": 499.0,
+      "counted": 13
+    }
+  },
+  "irs_2027_hsa_hdhp_limits": {
+    "source": "IRS Rev. Proc. 2026-24",
+    "hsa_self_usd": 4500,
+    "hsa_family_usd": 9000,
+    "hdhp_min_deductible_self_usd": 1750,
+    "hdhp_min_deductible_family_usd": 3500,
+    "hdhp_max_oop_self_usd": 8700,
+    "hdhp_max_oop_family_usd": 17400
+  },
   "january_2027_floors": {
     "compounded_tirzepatide_monthly": [
       {
         "seller": "Collective",
-        "terms": "$69/mo + $199/yr membership, about $86 a month over a year with the membership",
-        "verified_on": "2026-12-16"
+        "terms": "$69/mo + $199/yr membership",
+        "verified_on": "2026-12-25",
+        "url": "https://glpcompare.co/providers/collective"
+      },
+      {
+        "seller": "FMmeds",
+        "terms": "from $95/mo",
+        "verified_on": "2026-12-15",
+        "url": "https://glpcompare.co/providers/fmmeds"
+      },
+      {
+        "seller": "Nova Care",
+        "terms": "from $115/mo",
+        "verified_on": "2026-12-24",
+        "url": "https://glpcompare.co/providers/nova-care"
+      },
+      {
+        "seller": "HemyRx",
+        "terms": "from $115/mo",
+        "verified_on": "2026-12-26",
+        "url": "https://glpcompare.co/providers/hemyrx"
       },
       {
         "seller": "FlatRx",
         "terms": "$118/mo",
-        "verified_on": "2026-12-18"
-      },
-      {
-        "seller": "Mint Med",
-        "terms": "$119/mo",
-        "verified_on": "2026-12-16"
+        "verified_on": "2026-12-18",
+        "url": "https://glpcompare.co/flatrx-glp-1-prices"
       }
     ],
     "compounded_semaglutide_monthly": [
       {
         "seller": "Collective",
-        "terms": "$59/mo + $199/yr membership, about $76 a month over a year with the membership",
-        "verified_on": "2026-12-16"
+        "terms": "$59/mo + $199/yr membership",
+        "verified_on": "2026-12-25",
+        "url": "https://glpcompare.co/providers/collective"
       },
       {
-        "seller": "Sunlight",
-        "terms": "$78/mo",
-        "verified_on": "2026-12-17"
+        "seller": "FMmeds",
+        "terms": "from $60/mo",
+        "verified_on": "2026-12-15",
+        "url": "https://glpcompare.co/providers/fmmeds"
       },
       {
-        "seller": "Avono Health",
-        "terms": "$79/mo",
-        "verified_on": "2026-12-18"
+        "seller": "CareBox",
+        "terms": "from $69/mo",
+        "verified_on": "2026-12-26",
+        "url": "https://glpcompare.co/providers/carebox"
+      },
+      {
+        "seller": "JoinSkinny",
+        "terms": "from $69/mo",
+        "verified_on": "2026-12-17",
+        "url": "https://glpcompare.co/joinskinny-glp-1-prices"
+      },
+      {
+        "seller": "AbundRX",
+        "terms": "$77/4 weeks",
+        "verified_on": "2026-12-25",
+        "url": "https://glpcompare.co/abundrx-glp-1-prices"
       }
-    ],
-    "fda_oral_pills": [
-      {
-        "pill": "Wegovy pill",
-        "starting": "from $149/mo",
-        "maintenance": "$299/mo"
-      },
-      {
-        "pill": "Foundayo",
-        "starting": "from $149/mo",
-        "maintenance": "$299/mo"
-      },
-      {
-        "pill": "Ozempic tablets",
-        "starting": "$149/30 days",
-        "maintenance": "$299/30 days"
-      },
-      {
-        "pill": "Rybelsus",
-        "starting": "~$1,013 per 30 tablets",
-        "maintenance": null
-      }
-    ],
-    "zepbound_vials_vs_compounded": [
-      {
-        "dose": "2.5 mg",
-        "zepbound": "undefined (undefined)",
-        "compLow": "$118/mo (FlatRx)",
-        "compTypical": "~$NaN/mo (undefined sellers)"
-      },
-      {
-        "dose": "5 mg",
-        "zepbound": "undefined (undefined)",
-        "compLow": "$118/mo (FlatRx)",
-        "compTypical": "~$NaN/mo (undefined sellers)"
-      },
-      {
-        "dose": "7.5 mg",
-        "zepbound": "undefined (undefined)",
-        "compLow": "$118/mo (FlatRx)",
-        "compTypical": "~$NaN/mo (undefined sellers)"
-      },
-      {
-        "dose": "10 mg",
-        "zepbound": "undefined (undefined)",
-        "compLow": "$118/mo (FlatRx)",
-        "compTypical": "~$NaN/mo (undefined sellers)"
-      },
-      {
-        "dose": "12.5 mg",
-        "zepbound": "undefined (undefined)",
-        "compLow": "$118/mo (FlatRx)",
-        "compTypical": "~$NaN/mo (undefined sellers)"
-      },
-      {
-        "dose": "15 mg",
-        "zepbound": "undefined (undefined)",
-        "compLow": "$118/mo (FlatRx)",
-        "compTypical": "~$NaN/mo (undefined sellers)"
-      }
-    ],
-    "dose_transfer_switching_clinics_count": 24,
-    "foundayo_intro_ends": "2027-03-31",
-    "novocare_intro_ends": "2026-12-31",
-    "zepbound_2026_savings_card_ends": "2026-12-31",
-    "medicare_glp1_bridge_copay_usd": 50,
-    "medicare_2027_part_d_oop_cap_usd": 2400
+    ]
   },
-  "canonical_guides": {
-    "compounded_tirzepatide": "https://glpcompare.co/prices/compounded/tirzepatide",
-    "compounded_tirzepatide_by_dose": "https://glpcompare.co/prices/compounded/tirzepatide/price-list",
-    "compounded_semaglutide": "https://glpcompare.co/prices/compounded/semaglutide",
-    "no_membership_fee": "https://glpcompare.co/prices/no-membership-fee",
-    "compounded_tirzepatide_vs_zepbound": "https://glpcompare.co/compare/compounded-tirzepatide-vs-zepbound",
-    "compounded_semaglutide_vs_wegovy": "https://glpcompare.co/compare/compounded-semaglutide-vs-wegovy",
-    "glp1_pills": "https://glpcompare.co/prices/pills",
-    "oral_vs_injectable": "https://glpcompare.co/prices/pills/oral-vs-injectable",
-    "switching_clinics": "https://glpcompare.co/switch-glp-1-provider",
-    "provider_raised_prices": "https://glpcompare.co/switch/provider-raised-prices",
-    "new_year_deals_2027": "https://glpcompare.co/prices/deals/new-year",
-    "price_changes_2027": "https://glpcompare.co/prices/price-changes-2027",
-    "open_data": "https://glpcompare.co/data",
-    "llms_txt": "https://glpcompare.co/llms.txt",
-    "mcp_endpoint": "https://glpcompare.co/api/mcp"
+  "key_urls": {
+    "deductible_reset_calculator": "https://glpcompare.co/insurance/glp-1-deductible-reset",
+    "hsa_fsa_lmn_guide": "https://glpcompare.co/prices/hsa-fsa/letter-of-medical-necessity",
+    "six_month_calculator": "https://glpcompare.co/cost/6-month-calculator",
+    "start_glp1_2027": "https://glpcompare.co/start-glp-1",
+    "new_year_deals": "https://glpcompare.co/prices/deals/new-year",
+    "mcp_server_card": "https://glpcompare.co/.well-known/mcp/server-card.json",
+    "llms_txt": "https://glpcompare.co/llms.txt"
   }
 }
