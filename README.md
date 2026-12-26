@@ -59,3 +59,8 @@ Full daily CSV mirrors (CC BY 4.0):
 - **Zenodo Archive (NLM Dataset Catalog):** https://zenodo.org/records/25305344
 
 *Credit: "Source: GLPcompare GLP-1 price data (https://glpcompare.co/data)". Compounded medications are not FDA-approved. Price information, not medical advice.*
+
+## Postman Collection & Enriched MCP Server (Dec 26, 2026)
+- **Postman v2.1 collection:** [`glpcompare-jan-2027-postman-collection.json`](./glpcompare-jan-2027-postman-collection.json) (import into Postman for live REST API, `/jan-2027-glp1-prices.json`, `/api/v1/partner-feed-spec`, and Streamable HTTP MCP requests).
+- **Live Remote MCP server (no auth):** `https://glpcompare.co/api/mcp` (returns verified 30-day costs, HSA/FSA eligibility, Letter of Medical Necessity, shipping speed, async/no-video-visit, keep-current-dose switching, verified active promo codes, plus 6-month calculator and state New Year deals links).
+- **Discovery cards:** `https://glpcompare.co/.well-known/agent-card.json`, `https://glpcompare.co/.well-known/mcp/server-card.json`, `https://glpcompare.co/llms-jan-2027.txt`.
