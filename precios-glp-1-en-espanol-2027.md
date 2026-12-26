@@ -7,7 +7,7 @@ Datos abiertos (CC BY 4.0) mantenidos diariamente por [GLPcompare](https://glpco
 ## 1. Cambios del 1 de enero de 2027: seguro, Medicaid, Medicare y limites FSA/HSA
 
 - **Limite Health FSA 2027 (IRS IR-2026-133):** $3,500 anuales (monto completo disponible desde el 1 de enero segun IRS Pub 969; hasta $700 de traspaso si el plan lo permite). Guia: https://glpcompare.co/prices/hsa-fsa
-- **Limites HSA 2027 (IRS Rev. Proc. 2026-24):** $4,400 individual / $8,750 familiar.
+- **Limites HSA 2027 (IRS Rev. Proc. 2026-24):** $4,500 individual / $9,000 familiar.
 - **Seguro medico y Medicaid en espanol:** Que cubre cada aseguradora nacional y en que estados Medicaid cubre GLP-1 para bajar de peso (incluyendo Medi-Cal en California y los 50 estados mas Puerto Rico): https://glpcompare.co/es/seguro
 - **Medicare GLP-1 Bridge:** Copago de $50 por surtido de 28 o 30 dias para inscritos en Parte D que cumplan los requisitos: https://glpcompare.co/medicare-bridge-program
 - **Si perdio la cobertura el 1 de enero de 2027:** Calculadora de deducible 2027 vs. efectivo: https://glpcompare.co/insurance/glp-1-deductible-reset y guia de reemplazos: https://glpcompare.co/prices/lost-coverage
