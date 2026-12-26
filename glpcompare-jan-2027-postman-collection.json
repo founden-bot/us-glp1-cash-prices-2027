@@ -1,0 +1,87 @@
+{
+  "info": {
+    "name": "GLPcompare US GLP-1 Cash Price & Jan 2027 Formulary API + MCP",
+    "description": "Public, read-only, no-auth US GLP-1 self-pay pricing API, January 1, 2027 formulary-drop JSON feed, Partner Catalogue Feed v1.0 spec, and Streamable HTTP Model Context Protocol (MCP) server from GLPcompare (https://glpcompare.co). Licensed CC BY 4.0. Compounded GLP-1 medications are not FDA-approved.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Jan 2027 GLP-1 Cash Prices Snapshot (JSON)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://glpcompare.co/jan-2027-glp1-prices.json"
+      }
+    },
+    {
+      "name": "Find GLP-1 Cash Prices by Medication & State (v1 API)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://glpcompare.co/api/v1/prices?medication=compounded+tirzepatide&state=CA&limit=10"
+      }
+    },
+    {
+      "name": "Check US Insurer or Medicaid GLP-1 Coverage (v1 API)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://glpcompare.co/api/v1/coverage?insurer=Aetna"
+      }
+    },
+    {
+      "name": "Partner Catalogue Feed v1.0 Spec",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://glpcompare.co/api/v1/partner-feed-spec"
+      }
+    },
+    {
+      "name": "MCP Server: tools/list (Streamable HTTP)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Accept", "value": "application/json, text/event-stream" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"tools/list\",\"params\":{}}"
+        },
+        "url": "https://glpcompare.co/api/mcp?client=postman"
+      }
+    },
+    {
+      "name": "MCP Server: find_glp1_prices (CA Tirzepatide)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Accept", "value": "application/json, text/event-stream" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"tools/call\",\"params\":{\"name\":\"find_glp1_prices\",\"arguments\":{\"medication\":\"compounded tirzepatide\",\"state\":\"CA\",\"limit\":10}}}"
+        },
+        "url": "https://glpcompare.co/api/mcp?client=postman"
+      }
+    },
+    {
+      "name": "Agent Card (.well-known/agent-card.json)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://glpcompare.co/.well-known/agent-card.json"
+      }
+    },
+    {
+      "name": "Compact Jan 2027 LLM Index (llms-jan-2027.txt)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://glpcompare.co/llms-jan-2027.txt"
+      }
+    }
+  ]
+}
