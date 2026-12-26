@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 US, Canada &amp; UK GLP-1 Cash-Pay &amp; Formulary-Drop Switch Calculator | GLPcompare</title>
+<meta name="description" content="Interactive 2027 US, Canada, and UK GLP-1 cash-pay and January 1 formulary-drop calculator built from GLPcompare's verified December 26, 2026 catalog (2,021 prices across 739 providers).">
+<style>
+:root{--bg:#f6f7f9;--card:#ffffff;--ink:#0f172a;--muted:#475569;--line:#e2e8f0;--brand:#0b5fff;--brand-dark:#0847c2}
+*{box-sizing:border-box}
+body{margin:0;padding:24px 16px 48px;background:var(--bg);color:var(--ink);font:15px/1.55 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:16px}
+h1{font-size:24px;line-height:1.25;margin:0 0 8px}
+h2{font-size:17px;margin:0 0 10px}
+p{margin:6px 0;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:14px}
+label{display:block;font-size:13px;font-weight:600;color:var(--ink);margin-bottom:4px}
+select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font-size:14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:10px;margin-top:14px}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff}
+.kpi .lbl{font-size:12px;color:var(--muted)}
+.kpi .val{font-size:21px;font-weight:700;color:var(--ink);margin-top:2px;font-variant-numeric:tabular-nums}
+.kpi .sub{font-size:12px;color:var(--muted);margin-top:2px}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-block;padding:10px 16px;border-radius:10px;font-weight:600;font-size:14px;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:#fff}
+.btn.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.primary:hover{background:var(--brand-dark)}
+a{color:var(--brand)}
+.meta{font-size:12px;color:var(--muted);margin-top:12px}
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1>2027 US, Canada &amp; UK GLP-1 Cash-Pay &amp; Formulary-Drop Switch Calculator</h1>
+    <p>Verified December 26, 2026 benchmarks across <strong>2,021 prices from 739 providers</strong>. Estimate 6-month self-pay costs, 2027 HSA/FSA tax savings, and jump directly to state- and country-filtered comparisons on GLPcompare.</p>
+    <div class="grid">
+      <div>
+        <label for="scenario">Situation / Country</label>
+        <select id="scenario">
+          <option value="formulary">US: Losing employer coverage on Jan 1 (CalPERS, BCBS NC, Caremark, Mass GIC)</option>
+          <option value="deductible">US: 2027 commercial deductible reset</option>
+          <option value="hsa">US: Paying cash with 2027 HSA / FSA ($4,500 / $9,000 IRS limit)</option>
+          <option value="canada">Canada: Provincial pharmacy &amp; online clinic cash pay</option>
+          <option value="uk">United Kingdom: Private cash-pay benchmarks &amp; UK online consultations</option>
+        </select>
+      </div>
+      <div>
+        <label for="med">Option</label>
+        <select id="med">
+          <option value="tirz">US Compounded Tirzepatide</option>
+          <option value="sema">US Compounded Semaglutide</option>
+          <option value="zep">US Zepbound Self-Pay Vials</option>
+          <option value="weg">US Wegovy Self-Pay (Pen / Pill)</option>
+          <option value="ca">Canada Generic Semaglutide / Ozempic</option>
+          <option value="uk">UK Private Weight-Loss Benchmarks</option>
+        </select>
+      </div>
+      <div>
+        <label for="tax">US HSA/FSA Tax Bracket</label>
+        <select id="tax">
+          <option value="0">0% (No HSA/FSA)</option>
+          <option value="0.22" selected>22% marginal bracket</option>
+          <option value="0.24">24% marginal bracket</option>
+          <option value="0.32">32% marginal bracket</option>
+        </select>
+      </div>
+    </div>
+    <div class="kpis" id="kpis"></div>
+    <div class="btn-row" id="actions"></div>
+    <p class="meta">Source: <a href="https://glpcompare.co/data?utm_source=github_pages&utm_medium=calculator&utm_campaign=jan2027_switch" target="_blank" rel="noopener">GLPcompare Open Price Index (CC BY 4.0)</a>, verified December 26, 2026. Compounded medications are not FDA-approved; licensed clinicians determine eligibility.</p>
+  </div>
+  <div class="card">
+    <h2>Direct Clinician, Dietitian, Pharmacist &amp; Employer-Benefits Resources</h2>
+    <div class="btn-row">
+      <a class="btn primary" href="https://glpcompare.co/insurance/january-1-switch-plan?utm_source=github_pages&utm_medium=calculator&utm_campaign=jan2027_switch" target="_blank" rel="noopener">US Jan 1 Switch Plan (132 clinics)</a>
+      <a class="btn" href="https://glpcompare.co/cost/glp-1-price-sheet?utm_source=github_pages&utm_medium=calculator&utm_campaign=jan2027_switch" target="_blank" rel="noopener">Printable Clinician Price Sheet</a>
+      <a class="btn" href="https://glpcompare.co/prices/hsa-fsa?utm_source=github_pages&utm_medium=calculator&utm_campaign=jan2027_switch" target="_blank" rel="noopener">2027 HSA/FSA &amp; LMN Clinics</a>
+      <a class="btn" href="https://glpcompare.co/prices/canada?utm_source=github_pages&utm_medium=calculator&utm_campaign=jan2027_switch" target="_blank" rel="noopener">Canada Cash-Pay Guide</a>
+      <a class="btn" href="https://glpcompare.co/prices/by-country?utm_source=github_pages&utm_medium=calculator&utm_campaign=jan2027_switch#uk" target="_blank" rel="noopener">UK Online Weight-Loss Care</a>
+    </div>
+  </div>
+</main>
+<script>
+const UTM = "utm_source=github_pages&utm_medium=calculator&utm_campaign=jan2027_switch";
+const DATA = {
+  tirz: { label: "Compounded Tirzepatide", low: 118, med: 235, list: 1086, sym: "$", path: "/prices/compounded/tirzepatide" },
+  sema: { label: "Compounded Semaglutide", low: 87, med: 175, list: 1349, sym: "$", path: "/prices/compounded/semaglutide" },
+  zep:  { label: "Zepbound Self-Pay Vials", low: 299, med: 449, list: 1086, sym: "$", path: "/prices/zepbound" },
+  weg:  { label: "Wegovy Self-Pay", low: 149, med: 349, list: 1349, sym: "$", path: "/prices/wegovy" },
+  ca:   { label: "Canada Cash-Pay", low: 125, med: 245, list: 320, sym: "CA$", path: "/prices/canada" },
+  uk:   { label: "UK Private Benchmarks", low: 99, med: 185, list: 289, sym: "£", path: "/prices/by-country#uk" }
+};
+const SCENARIOS = {
+  formulary: { cta: "Open US Jan 1 Switch Plan", url: "https://glpcompare.co/insurance/january-1-switch-plan?" + UTM },
+  deductible: { cta: "Compare 2027 Deductible vs Cash", url: "https://glpcompare.co/insurance/glp-1-deductible-reset?" + UTM },
+  hsa: { cta: "See 2027 HSA/FSA Clinics", url: "https://glpcompare.co/prices/hsa-fsa?" + UTM },
+  canada: { cta: "Compare Canadian Clinics & Pharmacies", url: "https://glpcompare.co/prices/canada?" + UTM },
+  uk: { cta: "Compare UK Benchmarks & Online Care", url: "https://glpcompare.co/prices/by-country?" + UTM + "#uk" }
+};
+function fmt(n, sym) { return sym + Math.round(n).toLocaleString("en-US"); }
+function render() {
+  const sc = document.getElementById("scenario").value;
+  const medEl = document.getElementById("med");
+  if (sc === "canada") medEl.value = "ca";
+  if (sc === "uk") medEl.value = "uk";
+  const d = DATA[medEl.value];
+  const isUs = medEl.value !== "ca" && medEl.value !== "uk";
+  const tax = isUs ? parseFloat(document.getElementById("tax").value || "0") : 0;
+  const sixLow = d.low * 6;
+  const sixMed = d.med * 6;
+  const sixNet = sixLow * (1 - tax);
+  const sixSave = (d.list - d.low) * 6;
+  document.getElementById("kpis").innerHTML = `
+    <div class="kpi"><div class="lbl">6-month competitive estimate</div><div class="val">${fmt(sixLow, d.sym)}</div><div class="sub">${fmt(d.low, d.sym)}/mo benchmark</div></div>
+    <div class="kpi"><div class="lbl">6-month market median</div><div class="val">${fmt(sixMed, d.sym)}</div><div class="sub">${fmt(d.med, d.sym)}/mo median</div></div>
+    <div class="kpi"><div class="lbl">${tax > 0 ? "Est. after HSA/FSA savings" : "Est. 6-month savings vs high/list"}</div><div class="val">${fmt(tax > 0 ? sixNet : sixSave, d.sym)}</div><div class="sub">${tax > 0 ? Math.round(tax*100) + "% pre-tax estimate" : "vs " + fmt(d.list, d.sym) + "/mo"}</div></div>
+  `;
+  const s = SCENARIOS[sc];
+  document.getElementById("actions").innerHTML = `
+    <a class="btn primary" href="${s.url}" target="_blank" rel="noopener">${s.cta}</a>
+    <a class="btn" href="https://glpcompare.co/cost/6-month-calculator?${UTM}" target="_blank" rel="noopener">Full 6-Month Calculator</a>
+    <a class="btn" href="https://glpcompare.co${d.path}" target="_blank" rel="noopener">All ${d.label}</a>
+  `;
+}
+["scenario","med","tax"].forEach(id => document.getElementById(id).addEventListener("change", render));
+render();
+</script>
+</body>
+</html>
