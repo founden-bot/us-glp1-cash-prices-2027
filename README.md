@@ -1,6 +1,7 @@
 # US GLP-1 Self-Pay Cash Prices, 2027 Deductible Reset, Formulary Exclusions & Clinic Reference
 
 > **January 1, 2027 Insurance Reset, Deductible Calculator & HSA/FSA Guide:**
+> - **Interactive January 1, 2027 Coverage-Loss Switch Plan (Match Your Plan, Dose & US State):** https://glpcompare.co/insurance/january-1-switch-plan (pre-filled links: [CVS Caremark](https://glpcompare.co/insurance/january-1-switch-plan?plan=cvs-caremark) · [Express Scripts](https://glpcompare.co/insurance/january-1-switch-plan?plan=express-scripts) · [CalPERS (CA)](https://glpcompare.co/insurance/january-1-switch-plan?plan=calpers&state=CA) · [Medi-Cal (CA)](https://glpcompare.co/insurance/january-1-switch-plan?plan=medi-cal&state=CA) · [MassHealth (MA)](https://glpcompare.co/insurance/january-1-switch-plan?plan=masshealth&state=MA))
 > - **Interactive 2027 Deductible Reset vs. Cash-Pay Calculator:** https://glpcompare.co/insurance/glp-1-deductible-reset
 > - **2027 IRS HSA/FSA Limits & Letter of Medical Necessity (LMN) Guide:** https://glpcompare.co/prices/hsa-fsa/letter-of-medical-necessity
 > - **6-Month True-Cost & Dose-Escalation Calculator:** https://glpcompare.co/cost/6-month-calculator
