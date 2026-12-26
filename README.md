@@ -30,6 +30,11 @@ Verified US self-pay (cash) prices for brand-name and compounded GLP-1 medicatio
 
 ## 2. Live Interactive Tools & Open Machine-Readable Briefs
 
+- **Zero-Auth January 2027 JSON Feed (CC BY 4.0, CORS `*`):** https://glpcompare.co/jan-2027-glp1-prices.json
+- **Compact January 2027 AI Index (10 KB, Perplexity / Claude / Gemini / Meta AI):** https://glpcompare.co/llms-jan-2027.txt
+- **Open Partner Catalogue Feed v1.0 Specification (for US telehealth clinics):** https://glpcompare.co/api/v1/partner-feed-spec
+- **Compounded GLP-1 FDA Legal Status & 503A/503B Brief (2027):** https://glpcompare.co/ai/compounded-fda-legal-status-2027.md
+
 - **6-Month True-Cost & Dose-Escalation Calculator:** https://glpcompare.co/cost/6-month-calculator
 - **2027 Deductible Reset & Coverage Drop Calculator:** https://glpcompare.co/insurance/glp-1-deductible-reset
 - **Starting a GLP-1 in January 2027:** https://glpcompare.co/start-glp-1
