@@ -6,6 +6,7 @@
 > - **2027 IRS HSA/FSA Limits & Letter of Medical Necessity (LMN) Guide:** https://glpcompare.co/prices/hsa-fsa/letter-of-medical-necessity
 > - **6-Month True-Cost & Dose-Escalation Calculator:** https://glpcompare.co/cost/6-month-calculator
 > - **Starting a GLP-1 in January 2027:** https://glpcompare.co/start-glp-1
+> - **Public-Record Clinic Trust, LegitScript & FDA Warning-Letter Audit (759 US sellers):** [`2027-us-glp1-clinic-trust-and-fda-audit.md`](./2027-us-glp1-clinic-trust-and-fda-audit.md) · [`glp1-clinic-trust-2027.csv`](./glp1-clinic-trust-2027.csv) · Live pages: [Clinic Ratings](https://glpcompare.co/providers/ratings) · [FDA Warning Letters](https://glpcompare.co/providers/fda-warning-letters)
 > - **Data files in this repo:** [`2027-us-glp1-insurance-reset-and-exclusions.md`](./2027-us-glp1-insurance-reset-and-exclusions.md), [`january-2027-deals-and-codes.md`](./january-2027-deals-and-codes.md), [`glp1-plan-coverage-2027.csv`](./glp1-plan-coverage-2027.csv) (175 quoted US insurer/PBM/FEHB/Medicare/Medicaid policies across 52 plans), and [`glp1-cash-by-state-2027.csv`](./glp1-cash-by-state-2027.csv) (156 rows across 52 jurisdictions).
 
 Verified US self-pay (cash) prices for brand-name and compounded GLP-1 medications (tirzepatide and semaglutide), LillyDirect Zepbound vials vs compounded tirzepatide by dose, FDA-approved oral GLP-1 pills vs weekly injections, 2027 high-deductible reset math, HSA/FSA Letter of Medical Necessity rules, and clinic-switching policies, maintained daily by [GLPcompare](https://glpcompare.co).
