@@ -74,3 +74,11 @@ Full daily CSV mirrors (CC BY 4.0):
 
 - **English Diversified Cash-Pay Clinics & Verified Promo Codes (2027):** [CLINICS-AND-VERIFIED-CODES-2027.md](./CLINICS-AND-VERIFIED-CODES-2027.md) (month-to-month & no-membership clinics, verified codes, HSA/FSA LMN, Day-21 refill tracker)
 - **Guia en Espanol (EE. UU. 2027, Medi-Cal, CalPERS, HSA/FSA y pago directo):** [ES-GUIA-PRECIOS-GLP1-2027.md](./ES-GUIA-PRECIOS-GLP1-2027.md) | [glpcompare.co/es/seguro](https://glpcompare.co/es/seguro)
+
+## Archived DOI & Additional 2027 Reference Tables
+
+- **Zenodo DOI (December 26, 2026 / January 2027 edition):** [10.5281/zenodo.25658908](https://doi.org/10.5281/zenodo.25658908)
+- **Clinic Trustpilot, BBB & FDA Warning Letter Records:** https://glpcompare.co/providers/ratings
+- **2027 Insurance Coverage & Formulary Changes:** https://glpcompare.co/insurance/glp-1-coverage-2027
+- **Medicare GLP-1 Bridge Program ($50/mo copay rules):** https://glpcompare.co/medicare-bridge-program
+- **Current GLP-1 Promo Codes & Verified Deals:** https://glpcompare.co/prices/deals
