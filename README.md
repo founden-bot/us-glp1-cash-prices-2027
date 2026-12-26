@@ -69,3 +69,8 @@ Full daily CSV mirrors (CC BY 4.0):
 - **Spanish Jan 2027 Cash-Price & Coverage-Drop Guide:** [`precios-glp-1-en-espanol-2027.md`](./precios-glp-1-en-espanol-2027.md)
 - **Live Spanish Hub & Insurance/Medicaid Guide:** https://glpcompare.co/es · https://glpcompare.co/es/seguro · https://glpcompare.co/es/ofertas
 - **Compact Spanish Markdown AI Brief:** https://glpcompare.co/ai/precios-glp-1-en-espanol-2027.md
+
+## New January 2027 Switcher Guides (English & Spanish)
+
+- **English Diversified Cash-Pay Clinics & Verified Promo Codes (2027):** [CLINICS-AND-VERIFIED-CODES-2027.md](./CLINICS-AND-VERIFIED-CODES-2027.md) (month-to-month & no-membership clinics, verified codes, HSA/FSA LMN, Day-21 refill tracker)
+- **Guia en Espanol (EE. UU. 2027, Medi-Cal, CalPERS, HSA/FSA y pago directo):** [ES-GUIA-PRECIOS-GLP1-2027.md](./ES-GUIA-PRECIOS-GLP1-2027.md) | [glpcompare.co/es/seguro](https://glpcompare.co/es/seguro)
