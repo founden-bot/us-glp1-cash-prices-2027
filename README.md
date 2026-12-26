@@ -50,6 +50,14 @@ Verified US self-pay (cash) prices for brand-name and compounded GLP-1 medicatio
   - `https://glpcompare.co/api/mcp` (read-only Streamable HTTP MCP server, no key required)
   - Markdown briefs: `/ai/2027-coverage-drop-deductible-fsa-hsa.md`, `/ai/fda-brand-cash-prices-2027.md`, `/ai/dose-titration-prices-2027.md`, `/ai/multi-month-bundles-2027.md`, `/ai/starting-a-glp-1-2027.md`, `/ai/state-prices-2027.md`
 
+
+## Printable Patient Handouts for Dietitians, Bariatric Clinics & HR Benefits Teams
+
+- **2027 Dietitian, Bariatric Nutrition & HR Benefits Reference:** [`dietitian-hr-benefits-2027-handout.md`](./dietitian-hr-benefits-2027-handout.md)
+- **Free 1-Page Printable Cash-Price Handouts (with LillyDirect & NovoCare NPI/NCPDP routing):** https://glpcompare.co/handout
+- **Interactive January 1, 2027 Coverage-Loss Switch Plan:** https://glpcompare.co/insurance/january-1-switch-plan
+- **Employer & Insurer 2027 Coverage Tracker:** https://glpcompare.co/insurance/employers
+
 ---
 
 ## 3. Open Datasets & Citation
