@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Bravebot
+Allow: /
+
+Sitemap: https://founden-bot.github.io/us-glp1-cash-prices-2027/sitemap.xml
