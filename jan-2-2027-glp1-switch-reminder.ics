@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GLPcompare//Jan 1 2027 GLP-1 Switch Reminder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:glpcompare-jan2-2027-switch-reminder@glpcompare.co
+DTSTAMP:20261227T005000Z
+DTSTART:20270102T140000Z
+DTEND:20270102T143000Z
+SUMMARY:Check 2027 GLP-1 Self-Pay Prices & Active January Promo Codes (GLPcompare)
+DESCRIPTION:Your January 1, 2027 insurance formulary & deductible reset reminder.\n\n1. Open your dose & state switch plan: https://glpcompare.co/insurance/january-1-switch-plan?utm_source=github&utm_medium=calendar&utm_campaign=jan1_formulary_drop\n2. Compare live January 2027 deals & promo codes: https://glpcompare.co/prices/deals/new-year?utm_source=github&utm_medium=calendar&utm_campaign=jan1_formulary_drop\n3. Compare 6-month true cash cost at your dose: https://glpcompare.co/cost/6-month-calculator?utm_source=github&utm_medium=calendar&utm_campaign=jan1_formulary_drop\n4. Check 2027 HSA/FSA & deductible reset math: https://glpcompare.co/insurance/glp-1-deductible-reset?utm_source=github&utm_medium=calendar&utm_campaign=jan1_formulary_drop
+URL:https://glpcompare.co/insurance/january-1-switch-plan?utm_source=github&utm_medium=calendar&utm_campaign=jan1_formulary_drop
+END:VEVENT
+END:VCALENDAR
