@@ -1,0 +1,49 @@
+category,seller,product,brand_or_ingredient,form,compounded,advertised_price,cost_per_30_days_usd,membership_fee,checked_on,glpcompare_page
+fda_approved_brand_self_pay,LillyDirect (Eli Lilly),Trulicity single-dose pens,Trulicity,injection,no,from $389/28 days,416.79,,2026-12-23,https://glpcompare.co/providers/lillydirect
+fda_approved_brand_self_pay,LillyDirect (Eli Lilly),Foundayo (LillyDirect self-pay),Foundayo,tablet,no,from $149/mo,149,,2026-12-23,https://glpcompare.co/providers/lillydirect
+fda_approved_brand_self_pay,Costco Pharmacy,Ozempic pen via Costco,Ozempic,injection,no,$199/mo,,,2026-12-23,https://glpcompare.co/costco-glp-1-prices
+fda_approved_brand_self_pay,Costco Pharmacy,Ozempic tablets via Costco,Ozempic,tablet,no,from $149/mo,,,2026-12-23,https://glpcompare.co/costco-glp-1-prices
+fda_approved_brand_self_pay,Costco Pharmacy,Wegovy pen via Costco,Wegovy,injection,no,$349/mo,,,2026-12-23,https://glpcompare.co/costco-glp-1-prices
+fda_approved_brand_self_pay,Costco Pharmacy,"Wegovy pen via Costco (0.25 or 0.5 mg, first 2 fills)",Wegovy,injection,no,$199/mo for 2 fills,,,2026-12-23,https://glpcompare.co/costco-glp-1-prices
+fda_approved_brand_self_pay,Costco Pharmacy,Wegovy pill via Costco,Wegovy,tablet,no,$299/mo,,,2026-12-23,https://glpcompare.co/costco-glp-1-prices
+fda_approved_brand_self_pay,Costco Pharmacy,Wegovy pill via Costco (1.5 mg),Wegovy,tablet,no,$149/mo,,,2026-12-23,https://glpcompare.co/costco-glp-1-prices
+fda_approved_brand_self_pay,NovoCare (Novo Nordisk),Ozempic pen,Ozempic,injection,no,$199/fill initially,213.21,,2026-12-23,https://glpcompare.co/providers/novocare
+fda_approved_brand_self_pay,NovoCare (Novo Nordisk),Ozempic tablets,Ozempic,tablet,no,$149/30 days,149,,2026-12-23,https://glpcompare.co/providers/novocare
+fda_approved_brand_self_pay,NovoCare (Novo Nordisk),Wegovy HD pen (7.2 mg),Wegovy HD,injection,no,$399/28 days,427.5,,2026-12-23,https://glpcompare.co/providers/novocare
+fda_approved_brand_self_pay,NovoCare (Novo Nordisk),Wegovy pen (standard doses 0.25-2.4 mg),Wegovy,injection,no,$199/fill initially,213.21,,2026-12-23,https://glpcompare.co/providers/novocare
+fda_approved_brand_self_pay,NovoCare (Novo Nordisk),Wegovy pill (oral semaglutide),Wegovy,tablet,no,from $149/mo,149,,2026-12-23,https://glpcompare.co/providers/novocare
+fda_approved_brand_self_pay,LillyDirect (Eli Lilly),Mounjaro single-dose pens,Mounjaro,injection,no,from $499/28 days,534.64,,2026-12-23,https://glpcompare.co/providers/lillydirect
+fda_approved_brand_self_pay,LillyDirect (Eli Lilly),Zepbound KwikPen (multi-dose pen),Zepbound,injection,no,$299-$449/28 days,320.36,,2026-12-23,https://glpcompare.co/providers/lillydirect
+fda_approved_brand_self_pay,LillyDirect (Eli Lilly),Zepbound single-dose vials (2.5 mg),Zepbound,injection,no,$299/28 days,320.36,,2026-12-23,https://glpcompare.co/providers/lillydirect
+fda_approved_brand_self_pay,LillyDirect (Eli Lilly),Zepbound single-dose vials (5 mg),Zepbound,injection,no,$399/28 days,427.5,,2026-12-23,https://glpcompare.co/providers/lillydirect
+fda_approved_brand_self_pay,LillyDirect (Eli Lilly),Zepbound single-dose vials (7.5-15 mg),Zepbound,injection,no,$449/28 days,481.07,,2026-12-23,https://glpcompare.co/providers/lillydirect
+compounded_tirzepatide_no_membership,FMmeds,Compounded tirzepatide with B12 via FMmeds,Tirzepatide,,yes,from $95/mo,,,2026-12-15,https://glpcompare.co/providers/fmmeds
+compounded_tirzepatide_no_membership,Cielo,Compounded tirzepatide via Cielo,Tirzepatide,injection,yes,from $99/mo,,none,2026-12-19,https://glpcompare.co/cielo-glp-1-prices
+compounded_tirzepatide_no_membership,Pill Pals,Compounded tirzepatide vial via Pill Pals,Tirzepatide,injection,yes,from $99/vial,,none,2026-12-26,https://glpcompare.co/providers/pillpals
+compounded_tirzepatide_no_membership,Zoya,Compounded tirzepatide via Zoya (Drug Crafters),Tirzepatide,injection,yes,$299/12 weeks,106.79,none,2026-12-20,https://glpcompare.co/joinzoya-glp-1-prices
+compounded_tirzepatide_no_membership,FlatRx,Compounded tirzepatide via FlatRx,Tirzepatide,injection,yes,$118/mo,,none,2026-12-18,https://glpcompare.co/flatrx-glp-1-prices
+compounded_tirzepatide_no_membership,JoinSkinny,Compounded tirzepatide via JoinSkinny,Tirzepatide,injection,yes,from $119/mo,,none,2026-12-17,https://glpcompare.co/joinskinny-glp-1-prices
+compounded_tirzepatide_no_membership,Mint Med,Compounded tirzepatide via Mint Med,Tirzepatide,injection,yes,$119/mo,,none,2026-12-16,https://glpcompare.co/providers/mint-med
+compounded_tirzepatide_no_membership,PEPLUX,Compounded tirzepatide via PEPLUX,Tirzepatide,injection,yes,$119/mo,,,2026-12-22,https://glpcompare.co/peplux-glp-1-prices
+compounded_tirzepatide_no_membership,Pomegranate Health,Compounded tirzepatide via Pomegranate Health,Tirzepatide,injection,yes,$119/mo,,,2026-12-26,https://glpcompare.co/pomegranate-health-glp-1-prices
+compounded_tirzepatide_no_membership,MaxLife,Compounded tirzepatide via MaxLife,Tirzepatide,injection,yes,$120/mo,,none,2026-12-25,https://glpcompare.co/providers/maxlife
+compounded_tirzepatide_no_membership,Limitless Health,Compounded tirzepatide with glycine via Limitless Health,Tirzepatide,injection,yes,$123/mo,,none,2026-12-20,https://glpcompare.co/limitless-health-glp-1-prices
+compounded_tirzepatide_no_membership,Fresh Day Meds,Compounded tirzepatide via Fresh Day Meds,Tirzepatide,injection,yes,$125/mo,,none,2026-12-26,https://glpcompare.co/fresh-day-glp-1-prices
+compounded_tirzepatide_no_membership,YOURx Health,Compounded tirzepatide with B12 via YOURx Health,Tirzepatide,injection,yes,from $125/mo,,none,2026-12-18,https://glpcompare.co/yourx-health-glp-1-prices
+compounded_tirzepatide_no_membership,Mondae,Compounded tirzepatide via Mondae,Tirzepatide,injection,yes,$126/mo,,none,2026-12-24,https://glpcompare.co/providers/mondae
+compounded_tirzepatide_no_membership,Biotech Lifestyle,Compounded tirzepatide with B12 via Biotech Lifestyle,Tirzepatide,injection,yes,$128/mo,,none,2026-12-23,https://glpcompare.co/providers/biotech-lifestyle
+compounded_semaglutide_no_membership,FMmeds,Compounded semaglutide with B12 via FMmeds,Semaglutide,,yes,from $60/mo,,,2026-12-15,https://glpcompare.co/providers/fmmeds
+compounded_semaglutide_no_membership,CareBox,Compounded semaglutide via CareBox,Semaglutide,injection,yes,from $69/mo,,none,2026-12-26,https://glpcompare.co/providers/carebox
+compounded_semaglutide_no_membership,Cielo,Compounded semaglutide via Cielo,Semaglutide,injection,yes,from $69/mo,,none,2026-12-19,https://glpcompare.co/cielo-glp-1-prices
+compounded_semaglutide_no_membership,JoinSkinny,Compounded semaglutide via JoinSkinny,Semaglutide,injection,yes,from $69/mo,,none,2026-12-17,https://glpcompare.co/joinskinny-glp-1-prices
+compounded_semaglutide_no_membership,Sunlight,Compounded semaglutide via Sunlight,Semaglutide,,yes,$78/mo,,none,2026-12-17,https://glpcompare.co/sunlight-glp-1-prices
+compounded_semaglutide_no_membership,Avono Health,Compounded semaglutide via Avono Health,Semaglutide,injection,yes,$79/mo,,none,2026-12-18,https://glpcompare.co/avono-health-glp-1-prices
+compounded_semaglutide_no_membership,Direct Meds,Compounded semaglutide via Direct Meds,Semaglutide,,yes,$79/mo,,none,2026-12-18,https://glpcompare.co/providers/direct-meds
+compounded_semaglutide_no_membership,Embody,Compounded semaglutide via Embody,Semaglutide,injection,yes,$79/mo,,none,2026-12-25,https://glpcompare.co/embody-glp-1-prices
+compounded_semaglutide_no_membership,SuperHealthy Rx,Compounded semaglutide via SuperHealthy Rx,Semaglutide,injection,yes,from $79/mo,,,2026-12-26,https://glpcompare.co/superhealthy-rx-glp-1-prices
+compounded_semaglutide_no_membership,TeleClinic,Compounded semaglutide via TeleClinic,Semaglutide,injection,yes,$79/mo,,none,2026-12-26,https://glpcompare.co/teleclinic-glp-1-prices
+compounded_semaglutide_no_membership,AbundRX,Compounded semaglutide via AbundRX,Semaglutide,injection,yes,$77/4 weeks,82.5,none,2026-12-25,https://glpcompare.co/abundrx-glp-1-prices
+compounded_semaglutide_no_membership,Limitless Health,Compounded semaglutide with glycine via Limitless Health,Semaglutide,injection,yes,$84/mo,,none,2026-12-20,https://glpcompare.co/limitless-health-glp-1-prices
+compounded_semaglutide_no_membership,Mondae,Compounded semaglutide via Mondae,Semaglutide,injection,yes,$87/mo,,none,2026-12-22,https://glpcompare.co/providers/mondae
+compounded_semaglutide_no_membership,altRx,Compounded semaglutide via altRx,Semaglutide,injection,yes,from $89/mo,,none,2026-12-26,https://glpcompare.co/altrx-glp-1-prices
+compounded_semaglutide_no_membership,CAPO Health,Compounded semaglutide via CAPO Health,Semaglutide,injection,yes,$89/mo,,none,2026-12-22,https://glpcompare.co/capo-health-glp-1-prices
