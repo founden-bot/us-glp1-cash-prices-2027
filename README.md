@@ -1,5 +1,13 @@
 # US GLP-1 Self-Pay Cash Prices, 2027 Deductible Reset, Formulary Exclusions & Clinic Reference
 
+## January 1, 2027 Formulary-Loss Open Data Mirrors & Interactive Tools
+
+- **2027 Insurer, PBM & Employer Formulary Exclusions + Deductible-Reset Calculator (175 quoted policy rules):** [https://founden-bot.github.io/us-glp1-cash-prices-2027/2027-formulary-exclusions.html](https://founden-bot.github.io/us-glp1-cash-prices-2027/2027-formulary-exclusions.html)
+- **2027 US GLP-1 Cash-Pay Floors by State (52 jurisdictions, lowest & month-to-month floors):** [https://founden-bot.github.io/us-glp1-cash-prices-2027/2027-state-cash-prices.html](https://founden-bot.github.io/us-glp1-cash-prices-2027/2027-state-cash-prices.html)
+- **January 1, 2027 Self-Pay Switch Checklist & Free Jan 2 Reminder:** [https://founden-bot.github.io/us-glp1-cash-prices-2027/jan-1-switch.html](https://founden-bot.github.io/us-glp1-cash-prices-2027/jan-1-switch.html)
+- **Kaggle Open Dataset (`2027-us-glp1-insurance-loss-cash-prices`, CC BY 4.0):** [https://www.kaggle.com/datasets/glpcompare/2027-us-glp1-insurance-loss-cash-prices](https://www.kaggle.com/datasets/glpcompare/2027-us-glp1-insurance-loss-cash-prices)
+- **Zenodo Permanent Archive (DOI `10.5281/zenodo.25675145`):** [https://zenodo.org/records/25675145](https://zenodo.org/records/25675145)
+
 > **January 1, 2027 Formulary-Drop Alert (5 Days Away):** [Read the Jan 1 US GLP-1 Insurance Drop Checklist & Verified Cash-Pay Clinic Table](./jan-1-2027-formulary-drop-checklist.md) · [Download Free Jan 2, 2027 Switch Reminder (`.ics` calendar file, no email required)](./jan-2-2027-glp1-switch-reminder.ics)
 
 > **January 1, 2027 Insurance Reset, Deductible Calculator & HSA/FSA Guide:**
