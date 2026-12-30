@@ -1,5 +1,13 @@
 # US GLP-1 Self-Pay Cash Prices, 2027 Deductible Reset, Formulary Exclusions & Clinic Reference
 
+
+> **Updated Dec 30, 2026: Live 612-Row US Refill Price Spreadsheet (All 50 States + DC)**
+> Compare 12-week (84-day) vs full 90-day compounded tirzepatide and semaglutide whole orders across all 50 states and 6 doses each, plus LillyDirect ($299-$449/28d) and NovoCare (from $149/mo) cash tiers across 2,036 US offers and 746 sellers:
+> - **Interactive Live Spreadsheet (no sign-up):** https://glpcompare.co/glp-1-price-spreadsheet?utm_source=github&utm_medium=open_data&utm_campaign=jan1_formulary_drop
+> - **Auto-Updating Public Google Sheet:** https://docs.google.com/spreadsheets/d/e/2PACX-1vRrVZV4a11wUdRWaxWxlDq1VG00G7K-61fvHzlPGQmj5GrwFpkTHE5J-uTkekatJO4QBeSa1ekMICM-/pubhtml
+> - **Jan 1 Insurance Coverage-Loss Switch Guide:** https://glpcompare.co/lost-glp-1-insurance-coverage?utm_source=github&utm_medium=open_data&utm_campaign=jan1_formulary_drop
+
+
 ## January 1, 2027 Formulary-Loss Open Data Mirrors & Interactive Tools
 
 - **2027 Insurer, PBM & Employer Formulary Exclusions + Deductible-Reset Calculator (175 quoted policy rules):** [https://founden-bot.github.io/us-glp1-cash-prices-2027/2027-formulary-exclusions.html](https://founden-bot.github.io/us-glp1-cash-prices-2027/2027-formulary-exclusions.html)
