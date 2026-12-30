@@ -1,5 +1,7 @@
 # US GLP-1 Self-Pay Cash Prices, 2027 Deductible Reset, Formulary Exclusions & Clinic Reference
 
+**Fresno Unified PPO A and B** · Zepbound prices at the pharmacy after the January 1 change. Compare the two pen types, savings limits and refill deadlines. [English](https://founden-bot.github.io/us-glp1-cash-prices-2027/fresno.html) · [Español](https://founden-bot.github.io/us-glp1-cash-prices-2027/fresno-es.html) · [Print in English](https://founden-bot.github.io/us-glp1-cash-prices-2027/fresno.pdf) · [Imprimir en español](https://founden-bot.github.io/us-glp1-cash-prices-2027/fresno-es.pdf)
+
 
 > **Updated Dec 30, 2026: Live 612-Row US Refill Price Spreadsheet (All 50 States + DC)**
 > Compare 12-week (84-day) vs full 90-day compounded tirzepatide and semaglutide whole orders across all 50 states and 6 doses each, plus LillyDirect ($299-$449/28d) and NovoCare (from $149/mo) cash tiers across 2,036 US offers and 746 sellers:
