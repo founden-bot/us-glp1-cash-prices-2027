@@ -1,5 +1,12 @@
 # US GLP-1 Self-Pay Cash Prices, 2027 Deductible Reset, Formulary Exclusions & Clinic Reference
 
+> **New Dec 31, 2026: Post-Intro GLP-1 Month-2 Renewal Price Jumps (95 Plans Across 71 US Clinics)**
+> Paid an introductory cash discount or first-month promo and facing your first full-price refill? Compare what you actually paid for Month 1 against your full Month-2 renewal bill, 12-month stay cost, cheaper same-clinic renewal plans, and flat no-jump switching clinics:
+> - **Interactive Stay-vs-Switch Renewal Check (enter the exact intro offer or dollar amount you paid):** https://glpcompare.co/second-payment?utm_source=github&utm_medium=open_data&utm_campaign=post_intro_renewal
+> - **Interactive GitHub Pages Renewal Jump Table:** https://founden-bot.github.io/us-glp1-cash-prices-2027/second-payment-renewal-2027.html
+> - **Open Dataset CSV (186 clinic-medicine rows, CC BY 4.0):** [`glp1-renewal-prices-2027.csv`](./glp1-renewal-prices-2027.csv) · Live CSV: https://glpcompare.co/data/glp1-renewal-prices.csv
+> - **AI & Buyer Markdown Guide:** [`2027-glp1-price-after-first-month-renewal-guide.md`](./2027-glp1-price-after-first-month-renewal-guide.md) · Live AI Brief: https://glpcompare.co/ai/glp-1-renewal-prices-2027.md
+
 **At the pharmacy after a deductible reset?** [Compare one fill with a clinic order](https://founden-bot.github.io/us-glp1-cash-prices-2027/pharmacy-vs-clinic.html) · [Print the one-page guide](https://founden-bot.github.io/us-glp1-cash-prices-2027/pharmacy-vs-clinic.pdf) · [Download the Excel worksheet](https://founden-bot.github.io/us-glp1-cash-prices-2027/pharmacy-vs-clinic.xlsx)
 
 For 28 days of Zepbound KwikPen 5 mg, the medicine is $399 at LillyDirect. Ro Body charges $399 + $39 = $438 with the first month of care or $399 + $149 = $548 at monthly renewal, before extras. Check separate needles, taxes and other costs. US cash prices checked December 31, 2026.
