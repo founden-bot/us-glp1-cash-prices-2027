@@ -1,5 +1,10 @@
 # US GLP-1 Self-Pay Cash Prices, 2027 Deductible Reset, Formulary Exclusions & Clinic Reference
 
+**January 2027 · What will my refill cost?** Manufacturer cash prices for 28 days of Wegovy or Zepbound injections, refill deadlines and how to check your plan. Share or print freely.
+
+* Episcopal Church Medical Trust (active Anthem and Cigna members) · [Compare prices](https://founden-bot.github.io/us-glp1-cash-prices-2027/medical-trust.html) · [Print PDF](https://founden-bot.github.io/us-glp1-cash-prices-2027/medical-trust.pdf)
+* Mo-Kan Sheet Metal Workers Welfare Fund · [Compare prices](https://founden-bot.github.io/us-glp1-cash-prices-2027/mo-kan.html) · [Print PDF](https://founden-bot.github.io/us-glp1-cash-prices-2027/mo-kan.pdf)
+
 **Fresno Unified PPO A and B** · Zepbound prices at the pharmacy after the January 1 change. Compare the two pen types, savings limits and refill deadlines. [English](https://founden-bot.github.io/us-glp1-cash-prices-2027/fresno.html) · [Español](https://founden-bot.github.io/us-glp1-cash-prices-2027/fresno-es.html) · [Print in English](https://founden-bot.github.io/us-glp1-cash-prices-2027/fresno.pdf) · [Imprimir en español](https://founden-bot.github.io/us-glp1-cash-prices-2027/fresno-es.pdf)
 
 
