@@ -1,53 +1,55 @@
 # January 1, 2027 US GLP-1 Insurance Drop: Self-Pay Prices & Switch Checklist
 
-> **Verified:** December 27, 2026 · **Live source & weekly rechecks:** [GLPcompare.co](https://glpcompare.co/?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop)
+> **Verified:** December 31, 2026 for January 1, 2027 · **Live source & daily rechecks:** [GLPcompare.co](https://glpcompare.co/?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop)
 > **Free Calendar Reminder (no email required):** [Download `jan-2-2027-glp1-switch-reminder.ics`](./jan-2-2027-glp1-switch-reminder.ics) to get a January 2, 2027 morning reminder with your live switch plan.
 
-On **January 1, 2027**, commercial employers, state employee health plans, and ACA Marketplace formularies either exclude Zepbound and Wegovy for weight management or reset annual deductibles. This reference compiles verified self-pay cash prices directly from each seller's published pages so patients and HR benefits teams can compare real 2027 monthly and 6-month costs before missing a dose.
+On **January 1, 2027**, commercial employers (including Comcast, NBCUniversal, Deloitte, Raytheon, Mass General Brigham, Walmart, Fresno Unified, RIT, San Luis Obispo County), PBMs (CVS Caremark, Express Scripts, OptumRx), state employee health plans (CalPERS, Massachusetts GIC, NC State Health Plan, TRS-ActiveCare), and ACA Marketplace formularies either exclude Zepbound and Wegovy for weight management or reset annual deductibles. This reference compiles verified January 1, 2027 self-pay cash prices directly from each seller's published pages so patients and benefits teams can compare real monthly and 6-month costs before missing a dose.
 
 ## Live Interactive Tools on GLPcompare
 
 | Tool / Guide | What It Answers | Live URL |
 |---|---|---|
-| **January 1 Dose & State Switch Plan** | Match your current medication, dose, and US state to active self-pay options | https://glpcompare.co/insurance/january-1-switch-plan?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop |
-| **Lost Coverage Cash Prices** | Side-by-side cash prices for every brand pen, oral pill, and compounded option | https://glpcompare.co/prices/lost-coverage?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop |
-| **Employer-by-Employer 2027 List** | Published 2027 coverage policies for Walmart, Starbucks, FedEx, JPMorgan, TRS-ActiveCare, Mass GIC & more | https://glpcompare.co/insurance/employers?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop |
+| **January 1 Dose & State Switch Plan** | Match your plan drop, current medication, dose, and US state to active self-pay options | https://glpcompare.co/insurance/january-1-switch-plan?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop |
+| **Pay Monthly (No Multi-Month Lock-In)** | Compare single-cycle monthly/4-week cash billing vs. upfront prepaid bundles | https://glpcompare.co/prices/pay-monthly?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop |
+| **Already Have a Prescription?** | Compare fill-only cash pharmacies (LillyDirect, NovoCare, Amazon, Costco) vs. new clinic fees | https://glpcompare.co/prices/already-have-prescription?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop |
+| **Maintenance-Dose Refill Switcher** | Compare 68 clinics at 5-15 mg tirzepatide and 1-2.4 mg semaglutide without restarting | https://glpcompare.co/switch/maintenance-dose?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop |
+| **Employer-by-Employer 2027 List** | Published 2027 coverage policies for Walmart, Comcast, Deloitte, Raytheon, Mass GIC, CalPERS & more | https://glpcompare.co/insurance/employers?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop |
+| **2027 Deductible Reset & HSA/FSA** | When paying cash beats a 2027 deductible + IRS 2027 FSA ($3,500 Day-1) & HSA ($4,500/$9,000) limits | https://glpcompare.co/insurance/glp-1-deductible-reset?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop |
 | **6-Month True Cost Calculator** | Real 6-month totals including titration from starting dose to 2.4 mg / 15 mg maintenance | https://glpcompare.co/cost/6-month-calculator?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop |
-| **2027 Deductible Reset & HSA/FSA** | When paying cash beats a 2027 deductible + IRS 2027 HSA limits ($4,500 / $9,000) | https://glpcompare.co/insurance/glp-1-deductible-reset?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop |
-| **Provider Public Records (Trustpilot, BBB, FDA)** | Verify clinic ratings, LegitScript status, and FDA warning letters before paying | https://glpcompare.co/providers/ratings?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop |
 
-## Verified Self-Pay Cash Prices (Read Dec 2026)
+## Verified January 1, 2027 Self-Pay Cash Prices
 
-### 1. FDA-Approved Brand Self-Pay Programs
+### 1. FDA-Approved Brand Self-Pay Programs (Effective Jan 1, 2027)
 | Medication & Seller | Starting Price | Full / Maintenance Dose | Source Page on GLPcompare |
 |---|---|---|---|
-| **Zepbound vials & KwikPen** (LillyDirect self-pay) | $299 / 28 days (2.5 mg) | $399 (5 mg) · $449 / 28 days (7.5–15 mg, 45-day refill) | [Zepbound not covered](https://glpcompare.co/insurance/zepbound-not-covered?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop) |
-| **Wegovy pen** (NovoCare self-pay) | $199/fill intro (0.25–0.5 mg) | $349 / 28 days (0.25–2.4 mg) · $399 HD (7.2 mg) | [Wegovy not covered](https://glpcompare.co/insurance/wegovy-not-covered?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop) |
-| **Wegovy pill** (oral semaglutide) | from $149/mo | $299/mo (9–25 mg) | [Oral GLP-1 pills](https://glpcompare.co/prices/pills?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop) |
-| **Foundayo** (LillyDirect oral orforglipron) | from $149/mo | $299/mo (up to 17.2 mg, 45-day refill) | [Oral GLP-1 pills](https://glpcompare.co/prices/pills?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop) |
-| **Ozempic pen** (NovoCare self-pay) | $199/fill intro | up to $499 / 28 days | [Ozempic not covered](https://glpcompare.co/insurance/ozempic-not-covered?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop) |
+| **Zepbound vials & KwikPen** (LillyDirect self-pay) | $299 / 28 days (2.5 mg) | $399 (5 mg) · $449 / 28 days (7.5-15 mg, 45-day refill) | [Zepbound not covered](https://glpcompare.co/insurance/zepbound-not-covered?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop) |
+| **Wegovy pen** (NovoCare self-pay) | $349 / 28 days (0.25-2.4 mg; Dec 31 $199 intro ended) | $349 / 28 days (0.25-2.4 mg) · $399 HD (7.2 mg) | [Wegovy not covered](https://glpcompare.co/insurance/wegovy-not-covered?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop) |
+| **Ozempic pen** (NovoCare self-pay) | $349 / 28 days (0.25-1 mg; Dec 31 $199 intro ended) | $349 / 28 days (0.25-1 mg) · $499 (2 mg) | [Ozempic prices](https://glpcompare.co/prices/ozempic?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop) |
+| **Wegovy pill** (oral semaglutide) | from $149/mo (1.5 mg) | $299/mo (9-25 mg) | [Oral GLP-1 pills](https://glpcompare.co/prices/pills?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop) |
+| **Foundayo** (LillyDirect oral orforglipron) | from $149/mo | $399/mo | [Foundayo prices](https://glpcompare.co/prices/foundayo?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop) |
 
-### 2. Verified Online Prescribers & Cash-Pay Telehealth Clinics
-| Clinic / Prescriber | Published Offerings & Verified Cash Price | Key Terms | Live Details |
-|---|---|---|---|
-| **Sesame** | Wegovy pill or Foundayo from **$248 combined** ($398 maintenance); Zepbound vials **$398/mo** ($548 maintenance); Wegovy pen **$448/mo** | Online clinician care + FDA-approved self-pay medication combined | [Sesame prices](https://glpcompare.co/providers/sesame?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop) |
-| **DrHouse** | **$129 per online physician visit** | Prescription for FDA-approved Zepbound, Mounjaro, Wegovy, Ozempic, or Rybelsus sent to your pharmacy / self-pay channel | [DrHouse prices](https://glpcompare.co/providers/drhouse?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop) |
-| **Ro Body** | Wegovy pill / Foundayo **$188 first mo** ($448/mo ongoing); Wegovy pen **$238 first mo** ($498/mo ongoing); Zepbound KwikPen **$338 first mo** ($598/mo ongoing) | FDA-approved medications + separate Ro Body membership included in combined total | [Ro prices](https://glpcompare.co/providers/ro?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop) |
-| **Healthy Living Clinic** | Compounded semaglutide **$149/mo** (monthly); compounded tirzepatide **$149/4 weeks** (3-mo plan; $199/mo full dose) | Compounded; not FDA-approved | [Healthy Living Clinic prices](https://glpcompare.co/providers/healthy-living-clinic?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop) |
-| **Effecty** | Compounded semaglutide **$170/mo**; compounded tirzepatide **$235/mo** (code `EFF469` takes $100 off first order) | Month-to-month, flat rate across doses; compounded, not FDA-approved | [Effecty prices](https://glpcompare.co/providers/effecty?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop) |
-| **T·TIME Health** | Compounded semaglutide **$99/mo** (3-mo plan); compounded tirzepatide **$149/mo** (3-mo plan); 90-day semaglutide ODT **$297** | Flat price across doses; compounded, not FDA-approved | [T·TIME Health prices](https://glpcompare.co/providers/ttime?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop) |
-| **Aayu Well** | Compounded semaglutide **$200/4 weeks**; compounded tirzepatide **$300/4 weeks** | Month-to-month, no membership fee, flat price across doses; compounded, not FDA-approved | [Aayu Well prices](https://glpcompare.co/providers/aayu-well?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop) |
+### 2. Verified Compounded GLP-1 Cash Options (NOT FDA-approved)
 
-## 5-Step Checklist Before January 1, 2027
+Compounded semaglutide and compounded tirzepatide are prepared by state-licensed compounding pharmacies and are **NOT FDA-approved**. Prices below reflect verified January 1, 2027 published clinic rates:
 
-1. **Check the exact scope of your exclusion:** Many employers end coverage only for weight management while keeping type 2 diabetes or cardiovascular indications (see [Employer Coverage Tracker](https://glpcompare.co/insurance/employers?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop)).
-2. **Request a final December refill:** If your current plan allows an early or final fill before Dec 31, lock it in so you have a 3–4 week buffer while switching prescribers.
-3. **Price your real maintenance dose, not month 1:** Always compare 6-month totals at your prescribed dose (2.4 mg semaglutide / 10–15 mg tirzepatide) in the [6-Month Cost Calculator](https://glpcompare.co/cost/6-month-calculator?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop).
-4. **Compare 2027 deductible reset vs. cash pay:** If your 2027 deductible resets to $3,000+ on Jan 1, paying LillyDirect ($299–$449) or NovoCare ($149–$349) cash can cost less out-of-pocket in Q1 than paying negotiated plan rates toward your deductible ([Deductible Reset Guide](https://glpcompare.co/insurance/glp-1-deductible-reset?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop)).
-5. **Check HSA/FSA eligibility & public records:** Confirm Letter of Medical Necessity rules on [HSA/FSA GLP-1 Guide](https://glpcompare.co/prices/hsa-fsa?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop) and verify every seller's BBB, Trustpilot, and FDA warning-letter history on [Provider Ratings](https://glpcompare.co/providers/ratings?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop).
+| Clinic | Medicine | Published Price | Membership | Active Jan 1 Code | Live Page |
+|---|---|---|---|---|---|
+| **Collective** | Compounded tirzepatide | $69/mo + $199/yr membership | Separate membership | - | https://glpcompare.co/providers/collective |
+| **Sprout Health** | Compounded tirzepatide | $129/28 days | No membership fee | - | https://glpcompare.co/providers/sprout-health |
+| **Direct Meds** | Compounded tirzepatide | $129/mo | No membership fee | - | https://glpcompare.co/providers/direct-meds |
+| **Eden** | Compounded tirzepatide | $129/mo | No membership fee | - | https://glpcompare.co/providers/eden |
+| **FlatRx** | Compounded tirzepatide | $118/mo | No membership fee | - | https://glpcompare.co/providers/flatrx |
+| **MaxLife** | Compounded tirzepatide | $120/mo | No membership fee | - | https://glpcompare.co/providers/maxlife |
+| **Sprout Health** | Compounded semaglutide | $79/28 days | No membership fee | - | https://glpcompare.co/providers/sprout-health |
+| **Direct Meds** | Compounded semaglutide | $79/mo | No membership fee | - | https://glpcompare.co/providers/direct-meds |
+| **Collective** | Compounded semaglutide | $59/mo + $199/yr membership | Separate membership | - | https://glpcompare.co/providers/collective |
+| **Embody** | Compounded semaglutide | $79/mo | No membership fee | - | https://glpcompare.co/providers/embody |
+| **Gala Health** | Compounded semaglutide | $119/4 weeks | No membership fee | - | https://glpcompare.co/providers/gala-health |
+| **Refills** | Compounded semaglutide | from $99/mo | No membership fee | - | https://glpcompare.co/providers/refills |
 
-6. **Already have a prescription from your doctor? Avoid duplicate telehealth fees:** Compare fill-only cash pharmacies (LillyDirect, NovoCare, Amazon Pharmacy, Costco, and direct-fill Pill Pals) against telehealth visit fees on [Already Have a GLP-1 Prescription](https://glpcompare.co/prices/already-have-prescription?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop).
-7. **If your quoted offer is unavailable in your state or at your dose:** Keep your exact state, dose, and budget constraints to find your next verified clinic on [Offer Unavailable Next-Option Matcher](https://glpcompare.co/switch/offer-unavailable?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop).
-
----
-*Compounded GLP-1 medications are not FDA-approved. All prices are sourced directly from published seller pages on [GLPcompare.co](https://glpcompare.co/?utm_source=github&utm_medium=checklist&utm_campaign=jan1_formulary_drop). Some links on GLPcompare are from partners; GLPcompare may earn a commission if you click one.*
+### 3. Five-Step January 1 Switch Checklist
+1. **Confirm why the pharmacy quoted full price:** exclusion vs. separate employer program (e.g., 9amHealth, Virta/Vida RxSaveCard) vs. missing prior authorization vs. annual deductible reset.
+2. **Check fill-only cash pricing if you already hold a valid Rx:** send directly to LillyDirect, NovoCare, Amazon Pharmacy, or Costco with $0 telehealth membership fee (https://glpcompare.co/prices/already-have-prescription).
+3. **Match your current dose and US state:** check state licensing and dose-transfer rules before paying an intake fee (https://glpcompare.co/insurance/january-1-switch-plan).
+4. **Use fresh 2027 Day-1 FSA ($3,500) or HSA ($4,500/$9,000) funds:** filter clinics accepting HSA/FSA cards directly or issuing itemized receipts (https://glpcompare.co/prices/hsa-fsa).
+5. **Check Month-2 renewal prices and cancellation windows before subscribing:** avoid unexpected renewal jumps (https://glpcompare.co/second-payment).
