@@ -1,7 +1,7 @@
 {
   "source": "GLPcompare",
   "website": "https://glpcompare.co",
-  "updated": "2026-12-26",
+  "updated": "2026-12-31",
   "license": "CC BY 4.0",
   "tracked_priced_offers": 1481,
   "tracked_sellers": 553,
@@ -111,5 +111,167 @@
     "new_year_deals": "https://glpcompare.co/prices/deals/new-year",
     "mcp_server_card": "https://glpcompare.co/.well-known/mcp/server-card.json",
     "llms_txt": "https://glpcompare.co/llms.txt"
-  }
+  },
+  "generated_on": "2026-12-31",
+  "jan_1_2027_urls": {
+    "january_1_switch_plan": "https://glpcompare.co/insurance/january-1-switch-plan?utm_source=github&utm_medium=open_data&utm_campaign=jan1_switch",
+    "pay_monthly_clinics": "https://glpcompare.co/prices/pay-monthly?utm_source=github&utm_medium=open_data&utm_campaign=jan1_pay_monthly",
+    "itemized_receipts": "https://glpcompare.co/prices/itemized-receipts?utm_source=github&utm_medium=open_data&utm_campaign=jan1_receipts",
+    "second_payment_renewals": "https://glpcompare.co/second-payment?utm_source=github&utm_medium=open_data&utm_campaign=jan1_renewals",
+    "employer_exclusions_brief_md": "https://glpcompare.co/ai/2027-employer-glp1-exclusions.md",
+    "jan_2027_prices_json": "https://glpcompare.co/jan-2027-glp1-prices.json",
+    "mcp_server": "https://glpcompare.co/api/mcp"
+  },
+  "commercial_formulary_exclusions_2027": [
+    {
+      "slug": "cvs-caremark",
+      "plan": "CVS Caremark",
+      "kind": "pbm",
+      "rule_2027": "Only if your plan sponsor covers weight-loss drugs; Zepbound is preferred again",
+      "switch_plan_url": "https://glpcompare.co/insurance/january-1-switch-plan?plan=cvs-caremark",
+      "detail_url": "https://glpcompare.co/insurance/cvs-caremark"
+    },
+    {
+      "slug": "express-scripts",
+      "plan": "Express Scripts",
+      "kind": "pbm",
+      "rule_2027": "Only if your plan sponsor covers weight-loss drugs; Wegovy and Zepbound pens preferred",
+      "switch_plan_url": "https://glpcompare.co/insurance/january-1-switch-plan?plan=express-scripts",
+      "detail_url": "https://glpcompare.co/insurance/express-scripts"
+    },
+    {
+      "slug": "optum-rx",
+      "plan": "Optum Rx",
+      "kind": "pbm",
+      "rule_2027": "Only if your plan covers weight-loss drugs, under criteria your employer sets",
+      "switch_plan_url": "https://glpcompare.co/insurance/january-1-switch-plan?plan=optum-rx",
+      "detail_url": "https://glpcompare.co/insurance/optum-rx"
+    },
+    {
+      "slug": "blue-cross-blue-shield",
+      "plan": "Blue Cross Blue Shield",
+      "kind": "insurer",
+      "rule_2027": "It depends on your Blue company and plan; several ended weight-loss coverage",
+      "switch_plan_url": "https://glpcompare.co/insurance/january-1-switch-plan?plan=blue-cross-blue-shield",
+      "detail_url": "https://glpcompare.co/insurance/blue-cross-blue-shield"
+    },
+    {
+      "slug": "bcbs-louisiana",
+      "plan": "Blue Cross and Blue Shield of Louisiana",
+      "kind": "insurer",
+      "rule_2027": "Excluded in its 2027 large-group plan unless your Schedule of Benefits adds them",
+      "switch_plan_url": "https://glpcompare.co/insurance/january-1-switch-plan?plan=bcbs-louisiana&state=LA",
+      "detail_url": "https://glpcompare.co/insurance/bcbs-louisiana"
+    },
+    {
+      "slug": "unitedhealthcare",
+      "plan": "UnitedHealthcare",
+      "kind": "insurer",
+      "rule_2027": "Only if your employer's plan chose to cover weight-loss drugs",
+      "switch_plan_url": "https://glpcompare.co/insurance/january-1-switch-plan?plan=unitedhealthcare",
+      "detail_url": "https://glpcompare.co/insurance/unitedhealthcare"
+    },
+    {
+      "slug": "aetna",
+      "plan": "Aetna",
+      "kind": "insurer",
+      "rule_2027": "Only if your plan covers weight-loss drugs, after a weight program",
+      "switch_plan_url": "https://glpcompare.co/insurance/january-1-switch-plan?plan=aetna",
+      "detail_url": "https://glpcompare.co/insurance/aetna"
+    },
+    {
+      "slug": "cigna",
+      "plan": "Cigna",
+      "kind": "insurer",
+      "rule_2027": "Many Cigna plans exclude weight-loss drugs; covered plans need prior authorization",
+      "switch_plan_url": "https://glpcompare.co/insurance/january-1-switch-plan?plan=cigna",
+      "detail_url": "https://glpcompare.co/insurance/cigna"
+    },
+    {
+      "slug": "calpers",
+      "plan": "CalPERS",
+      "kind": "government",
+      "rule_2027": "Only for BMI 40 or higher on some HMO plans",
+      "switch_plan_url": "https://glpcompare.co/insurance/january-1-switch-plan?plan=calpers&state=CA",
+      "detail_url": "https://glpcompare.co/insurance/calpers"
+    },
+    {
+      "slug": "massachusetts-gic",
+      "plan": "Massachusetts GIC (state employee plans)",
+      "kind": "government",
+      "rule_2027": "Not for weight loss alone since July 1, 2026; heart disease, sleep apnea or MASH may still qualify",
+      "switch_plan_url": "https://glpcompare.co/insurance/january-1-switch-plan?plan=massachusetts-gic&state=MA",
+      "detail_url": "https://glpcompare.co/insurance/massachusetts-gic"
+    },
+    {
+      "slug": "comcast",
+      "plan": "Comcast employee plan",
+      "kind": "employer",
+      "rule_2027": "Ending: from January 2027 Comcast stops covering GLP-1s like Wegovy and Zepbound for weight loss; type 2 diabetes stays covered",
+      "switch_plan_url": "https://glpcompare.co/insurance/january-1-switch-plan?plan=comcast",
+      "detail_url": "https://glpcompare.co/insurance/comcast"
+    },
+    {
+      "slug": "nbcuniversal",
+      "plan": "NBCUniversal employee plan",
+      "kind": "employer",
+      "rule_2027": "Ending: from January 2027 NBCUniversal stops covering GLP-1s like Wegovy and Zepbound for weight loss; diabetes stays covered",
+      "switch_plan_url": "https://glpcompare.co/insurance/january-1-switch-plan?plan=nbcuniversal",
+      "detail_url": "https://glpcompare.co/insurance/nbcuniversal"
+    },
+    {
+      "slug": "deloitte",
+      "plan": "Deloitte employee plan",
+      "kind": "employer",
+      "rule_2027": "Ending: from January 2027 Deloitte's US medical plans no longer cover GLP-1s for weight loss",
+      "switch_plan_url": "https://glpcompare.co/insurance/january-1-switch-plan?plan=deloitte",
+      "detail_url": "https://glpcompare.co/insurance/deloitte"
+    },
+    {
+      "slug": "raytheon",
+      "plan": "Raytheon employee plan",
+      "kind": "employer",
+      "rule_2027": "Ending: from January 2027 Raytheon stops covering GLP-1s like Wegovy and Zepbound for weight loss; type 2 diabetes stays covered",
+      "switch_plan_url": "https://glpcompare.co/insurance/january-1-switch-plan?plan=raytheon",
+      "detail_url": "https://glpcompare.co/insurance/raytheon"
+    },
+    {
+      "slug": "mass-general-brigham",
+      "plan": "Mass General Brigham employee plan",
+      "kind": "employer",
+      "rule_2027": "Ending: from January 2027 Mass General Brigham stops covering GLP-1s for weight loss for its employees; diabetes stays covered",
+      "switch_plan_url": "https://glpcompare.co/insurance/january-1-switch-plan?plan=mass-general-brigham",
+      "detail_url": "https://glpcompare.co/insurance/mass-general-brigham"
+    },
+    {
+      "slug": "walmart",
+      "plan": "Walmart employee plan",
+      "kind": "employer",
+      "rule_2027": "No for weight loss: from 2027 Walmart covers GLP-1s at no cost for associates with type 2 diabetes, but not when prescribed only for weight loss",
+      "switch_plan_url": "https://glpcompare.co/insurance/january-1-switch-plan?plan=walmart",
+      "detail_url": "https://glpcompare.co/insurance/walmart"
+    },
+    {
+      "slug": "fresno-unified",
+      "plan": "Fresno Unified employee plan",
+      "kind": "employer",
+      "rule_2027": "Fresno Unified PPO Plans A and B end GLP-1 coverage for weight loss on January 1, 2027",
+      "switch_plan_url": "https://glpcompare.co/insurance/january-1-switch-plan?plan=fresno-unified&state=CA",
+      "detail_url": "https://glpcompare.co/insurance/fresno-unified"
+    }
+  ],
+  "employer_changes_2027_count": 5,
+  "irs_2027_limits": {
+    "health_fsa_limit": "$3,500",
+    "health_fsa_carryover_max": "$700",
+    "health_fsa_day_1_rule": "You must be able to receive the maximum amount of reimbursement (the amount you have elected to contribute for the year) at any time during the coverage period, regardless of the amount you have actually contributed.",
+    "hsa_self_limit": "$4,500",
+    "hsa_family_limit": "$9,000",
+    "hdhp_min_deductible_self": "$1,750",
+    "hdhp_min_deductible_family": "$3,500",
+    "hdhp_oop_max_self": "$8,700",
+    "hdhp_oop_max_family": "$17,400",
+    "guide_url": "https://glpcompare.co/prices/hsa-fsa"
+  },
+  "verified_reader_promo_codes_count": 23
 }
