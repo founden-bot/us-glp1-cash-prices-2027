@@ -26,6 +26,12 @@ For 28 days of Zepbound KwikPen 5 mg, the medicine is $399 at LillyDirect. Ro Bo
 > - **Jan 1 Insurance Coverage-Loss Switch Guide:** https://glpcompare.co/lost-glp-1-insurance-coverage?utm_source=github&utm_medium=open_data&utm_campaign=jan1_formulary_drop
 
 
+> **New Dec 31, 2026: January 1, 2027 Buyer Switcher & Single-Cycle Cash Tools**
+> - **True Pay-Monthly First-Payment Check (14 verified single-cycle cash clinics across all 50 states, 12 in CA):** https://glpcompare.co/prices/pay-monthly?utm_source=github&utm_medium=open_data&utm_campaign=jan1_pay_monthly · Guide: [`2027-pay-monthly-vs-prepaid-bundles-guide.md`](./2027-pay-monthly-vs-prepaid-bundles-guide.md)
+> - **Maintenance-Dose Refill Switcher (68 clinics, 5-15 mg tirzepatide & 1-2.4 mg semaglutide, online cancel & price locks):** https://glpcompare.co/switch/maintenance-dose?utm_source=github&utm_medium=open_data&utm_campaign=jan1_maintenance_switch · Guide: [`2027-maintenance-dose-refill-switching-guide.md`](./2027-maintenance-dose-refill-switching-guide.md)
+> - **Already Have a GLP-1 Prescription? (48 audited pharmacies & clinics, fill-only vs. clinical fee check):** https://glpcompare.co/prices/already-have-prescription?utm_source=github&utm_medium=open_data&utm_campaign=jan1_existing_rx · Guide: [`2027-already-have-glp1-prescription-fill-only-guide.md`](./2027-already-have-glp1-prescription-fill-only-guide.md)
+> - **Remote Streamable HTTP MCP Endpoints (keyless, 8 live tools v1.4.0):** `https://glpcompare.co/api/mcp` · Grok: `https://glpcompare.co/api/mcp/grok` · Cursor: `https://glpcompare.co/api/mcp/cursor` · Docs: [`MCP-SERVER.md`](./MCP-SERVER.md)
+
 ## January 1, 2027 Formulary-Loss Open Data Mirrors & Interactive Tools
 
 - **2027 Insurer, PBM & Employer Formulary Exclusions + Deductible-Reset Calculator (175 quoted policy rules):** [https://founden-bot.github.io/us-glp1-cash-prices-2027/2027-formulary-exclusions.html](https://founden-bot.github.io/us-glp1-cash-prices-2027/2027-formulary-exclusions.html)
@@ -83,7 +89,7 @@ Verified US self-pay (cash) prices for brand-name and compounded GLP-1 medicatio
   - `https://glpcompare.co/llms.txt`
   - `https://glpcompare.co/.well-known/mcp/server-card.json`
   - `https://glpcompare.co/.well-known/agent-card.json`
-  - `https://glpcompare.co/api/mcp` (read-only Streamable HTTP MCP server, no key required)
+  - `https://glpcompare.co/api/mcp` (read-only Streamable HTTP MCP server, no key required; path-scoped clients: `/api/mcp/grok`, `/api/mcp/cursor`)
   - Markdown briefs: `/ai/2027-coverage-drop-deductible-fsa-hsa.md`, `/ai/fda-brand-cash-prices-2027.md`, `/ai/dose-titration-prices-2027.md`, `/ai/multi-month-bundles-2027.md`, `/ai/starting-a-glp-1-2027.md`, `/ai/state-prices-2027.md`
 
 
