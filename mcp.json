@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "glpcompare": {
+      "url": "https://glpcompare.co/api/mcp/cursor"
+    }
+  }
+}

@@ -1,27 +1,35 @@
-# GLPcompare Public MCP Server & AI Discovery (`https://glpcompare.co/api/mcp`)
+# GLPcompare Public MCP Server & Plugin (`https://glpcompare.co/api/mcp`)
 
-Connect **Claude**, **Gemini CLI**, **Cursor**, **Perplexity**, **Copilot**, or any MCP-compatible assistant directly to GLPcompare's live, read-only US GLP-1 cash-price and 2027 insurance-coverage database (no API key or sign-in required).
+Connect **Grok**, **Grok Bot**, **Cursor**, **Claude**, **ChatGPT**, **Gemini CLI**, **Perplexity**, or any MCP-compatible client directly to GLPcompare's live, read-only US GLP-1 cash-price and 2027 insurance-coverage database (no API key or sign-in required).
 
-- **Remote Streamable HTTP Endpoint:** `https://glpcompare.co/api/mcp`
+- **Remote Streamable HTTP Endpoints:**
+  - General: `https://glpcompare.co/api/mcp`
+  - Grok / Grok Bot: `https://glpcompare.co/api/mcp/grok`
+  - Cursor: `https://glpcompare.co/api/mcp/cursor`
 - **Discovery Manifests:**
-  - `https://glpcompare.co/.well-known/mcp/server-card.json` (2026 MCP Server Card)
+  - `https://glpcompare.co/.well-known/mcp/server-card.json`
   - `https://glpcompare.co/.well-known/mcp.json`
-  - `https://glpcompare.co/.well-known/agent-card.json` (A2A Agent Card)
+  - `https://glpcompare.co/.well-known/agent-card.json`
   - `https://glpcompare.co/llms.txt`
   - `https://glpcompare.co/openapi.json`
 
-## Tools
-1. `check_glp1_insurance_coverage` : Quoted 2026-2027 coverage rules for US insurers, PBMs (Express Scripts, CVS Caremark, OptumRx), FEHB/PSHB, Medicare GLP-1 Bridge ($50/mo), and all 50 state Medicaid programs.
-2. `find_glp1_prices` : Lowest verified US self-pay prices ranked per 30 days by brand (`Zepbound`, `Wegovy`, `Foundayo`, `Ozempic`, `Mounjaro`), ingredient, oral/tablet formulation, maintenance/microdose plans, or compounded category, filtered by US state.
-3. `find_seller_glp1_prices` : Verified current US self-pay prices, billing terms, active promo codes, HSA/FSA acceptance, and pharmacy disclosures for any named clinic.
-4. `get_glp1_price_index` : Weekly GLPcompare US GLP-1 cash price index series.
-5. `check_glp1_renewal_price` : Intro first-order price vs. full Month-2 renewal bill, dollar jump, 12-month stay cost, cheaper same-clinic renewal plan, and lowest switching clinics for any US GLP-1 clinic and medicine.
+## Read-Only Tools (8 live tools, v1.4.0)
 
-## Live Markdown Briefs (`/ai/*.md`)
-- `https://glpcompare.co/ai/2027-coverage-drop-deductible-fsa-hsa.md`
-- `https://glpcompare.co/ai/fda-brand-cash-prices-2027.md`
-- `https://glpcompare.co/ai/dose-titration-prices-2027.md`
-- `https://glpcompare.co/ai/multi-month-bundles-2027.md`
-- `https://glpcompare.co/ai/starting-a-glp-1-2027.md`
-- `https://glpcompare.co/ai/state-prices-2027.md`
-- `https://glpcompare.co/ai/glp-1-renewal-prices-2027.md`
+1. `find_glp1_prices`: Lowest verified US self-pay prices ranked per 30 days by brand (`Zepbound`, `Wegovy`, `Wegovy pill`, `Foundayo`, `Ozempic`, `Mounjaro`), ingredient, oral/tablet form, microdose/maintenance, or compounded category, filtered by US state.
+2. `find_seller_glp1_prices`: Verified current US self-pay prices, billing terms, HSA/FSA acceptance, and active verified promo codes for one named clinic or maker program.
+3. `list_glp1_medications`: Every GLP-1 medication price list tracked by GLPcompare, with ranked counts and canonical page links.
+4. `check_glp1_insurance_coverage`: Quoted 2026-2027 coverage statements from US insurers, PBMs (CVS Caremark, Express Scripts, OptumRx), major employers, TRICARE, Medicare, and state Medicaid programs.
+5. `plan_jan1_2027_glp1_switch`: 12-month and 6-month cost comparison for January 1, 2027 insurance exclusions, prior-auth denials, or deductible resets with 2027 IRS FSA and HSA limits.
+6. `compare_glp1_gap_costs`: Total cash cost for a stated number of uninsured days at a specific compounded weekly dose, accounting for supply length and cancellation notice.
+7. `check_glp1_renewal_price`: First-month introductory price vs. full-price renewal bill, dollar jump, 12-month stay cost, and lower-cost steady switch options.
+8. `compare_maintenance_refill_switch`: Maintenance-dose cash refill prices (tirzepatide 5 to 15 mg, semaglutide 1 to 2.4 mg) filtered by state, no membership fee, flat dose pricing, online cancellation, and price locks.
+
+## Quick Verification
+
+```bash
+curl -s -X POST "https://glpcompare.co/api/mcp/cursor" \
+  -H "Content-Type: application/json" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
+```
+
+Informational US self-pay pricing and coverage reference only (not medical or insurance advice). Compounded medications are not FDA-approved; a licensed clinician decides on any prescription.

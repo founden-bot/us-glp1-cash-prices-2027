@@ -1,0 +1,15 @@
+{
+  "name": "glpcompare",
+  "version": "1.4.0",
+  "description": "Verified US self-pay cash prices for GLP-1 medications and 2027 US insurer, PBM, employer, and Medicaid coverage policies via a keyless read-only remote MCP server.",
+  "author": {
+    "name": "GLPcompare (O-mega Enterprise, Inc.)",
+    "email": "hello@glpcompare.co"
+  },
+  "homepage": "https://glpcompare.co",
+  "repository": "https://github.com/founden-bot/us-glp1-cash-prices-2027",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
