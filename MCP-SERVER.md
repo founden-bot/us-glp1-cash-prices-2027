@@ -15,6 +15,7 @@ Connect **Claude**, **Gemini CLI**, **Cursor**, **Perplexity**, **Copilot**, or 
 2. `find_glp1_prices` : Lowest verified US self-pay prices ranked per 30 days by brand (`Zepbound`, `Wegovy`, `Foundayo`, `Ozempic`, `Mounjaro`), ingredient, oral/tablet formulation, maintenance/microdose plans, or compounded category, filtered by US state.
 3. `find_seller_glp1_prices` : Verified current US self-pay prices, billing terms, active promo codes, HSA/FSA acceptance, and pharmacy disclosures for any named clinic.
 4. `get_glp1_price_index` : Weekly GLPcompare US GLP-1 cash price index series.
+5. `check_glp1_renewal_price` : Intro first-order price vs. full Month-2 renewal bill, dollar jump, 12-month stay cost, cheaper same-clinic renewal plan, and lowest switching clinics for any US GLP-1 clinic and medicine.
 
 ## Live Markdown Briefs (`/ai/*.md`)
 - `https://glpcompare.co/ai/2027-coverage-drop-deductible-fsa-hsa.md`
@@ -23,3 +24,4 @@ Connect **Claude**, **Gemini CLI**, **Cursor**, **Perplexity**, **Copilot**, or 
 - `https://glpcompare.co/ai/multi-month-bundles-2027.md`
 - `https://glpcompare.co/ai/starting-a-glp-1-2027.md`
 - `https://glpcompare.co/ai/state-prices-2027.md`
+- `https://glpcompare.co/ai/glp-1-renewal-prices-2027.md`
