@@ -1,5 +1,9 @@
 # US GLP-1 Self-Pay Cash Prices, 2027 Deductible Reset, Formulary Exclusions & Clinic Reference
 
+**At the pharmacy after a deductible reset?** [Compare one fill with a clinic order](https://founden-bot.github.io/us-glp1-cash-prices-2027/pharmacy-vs-clinic.html) · [Print the one-page guide](https://founden-bot.github.io/us-glp1-cash-prices-2027/pharmacy-vs-clinic.pdf) · [Download the Excel worksheet](https://founden-bot.github.io/us-glp1-cash-prices-2027/pharmacy-vs-clinic.xlsx)
+
+For 28 days of Zepbound KwikPen 5 mg, the medicine is $399 at LillyDirect. Ro Body charges $399 + $39 = $438 with the first month of care or $399 + $149 = $548 at monthly renewal, before extras. Check separate needles, taxes and other costs. US cash prices checked December 31, 2026.
+
 **January 2027 · What will my refill cost?** Manufacturer cash prices for 28 days of Wegovy or Zepbound injections, refill deadlines and how to check your plan. Share or print freely.
 
 * Episcopal Church Medical Trust (active Anthem and Cigna members) · [Compare prices](https://founden-bot.github.io/us-glp1-cash-prices-2027/medical-trust.html) · [Print PDF](https://founden-bot.github.io/us-glp1-cash-prices-2027/medical-trust.pdf)

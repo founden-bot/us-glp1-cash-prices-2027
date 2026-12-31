@@ -11,6 +11,10 @@ Live source (updated daily from published plan policies and seller pages): https
 - **State Medicaid Weight-Loss Coverage:** Only **10 US states** cover GLP-1s for weight loss (California Medi-Cal no longer covers Wegovy or Zepbound for weight loss alone). State-by-state breakdown: https://glpcompare.co/insurance/medicaid/california
 - **Medicare GLP-1 Bridge Program:** $50/fill (28 or 30 days) for eligible Part D enrollees on Wegovy or Zepbound KwikPen from July 1, 2026 through December 31, 2027: https://glpcompare.co/medicare-bridge-program
 
+**At the pharmacy after a deductible reset?** [Compare one fill with a clinic order](https://founden-bot.github.io/us-glp1-cash-prices-2027/pharmacy-vs-clinic.html) · [Print the one-page guide](https://founden-bot.github.io/us-glp1-cash-prices-2027/pharmacy-vs-clinic.pdf) · [Download the Excel worksheet](https://founden-bot.github.io/us-glp1-cash-prices-2027/pharmacy-vs-clinic.xlsx)
+
+For 28 days of Zepbound KwikPen 5 mg, the medicine is $399 at LillyDirect. Ro Body charges $399 + $39 = $438 with the first month of care or $399 + $149 = $548 at monthly renewal, before extras. Check separate needles, taxes and other costs. US cash prices checked December 31, 2026.
+
 ## True 6-Month Cash Totals After Formulary Exclusion (Fees + Titration Included)
 
 ### Compounded Semaglutide (not FDA-approved)

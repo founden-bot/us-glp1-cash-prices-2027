@@ -80,12 +80,14 @@ a{color:var(--brand)}
         </select>
       </div>
     </div>
+    <section hidden id="one-fill"><h2>Price check for a brand-name pen</h2><p id="one-fill-example"></p><p>US cash prices checked December 31, 2026. Check separate supplies and ask your plan which payments count toward your deductible. <a href="./pharmacy-vs-clinic.html">Enter my pharmacy and insurance quotes</a></p></section>
     <div class="kpis" id="kpis"></div>
     <div class="btn-row" id="actions"></div>
     <p class="meta">Source: <a href="https://glpcompare.co/data?utm_source=github_pages&utm_medium=calculator&utm_campaign=jan2027_switch" target="_blank" rel="noopener">GLPcompare Open Price Index (CC BY 4.0)</a>, verified December 26, 2026. Compounded medications are not FDA-approved; licensed clinicians determine eligibility.</p>
   </div>
   <div class="card">
     <h2>Direct Clinician, Dietitian, Pharmacist &amp; Employer-Benefits Resources</h2>
+    <p><strong>High deductible at pickup?</strong> <a href="./pharmacy-vs-clinic.html">Compare one Wegovy or Zepbound fill with a clinic order, including fees</a> · <a href="./pharmacy-vs-clinic.pdf">Print</a> · <a href="./pharmacy-vs-clinic.xlsx">Excel</a></p>
     <h3>January 2027 · Compare 28 days of Wegovy or Zepbound after a coverage change</h3>
     <p>Episcopal Church Medical Trust (active Anthem and Cigna members) · <a href="./medical-trust.html">Check refill costs</a> · <a href="./medical-trust.pdf">Print PDF</a></p>
     <p>Mo-Kan Sheet Metal Workers Welfare Fund · <a href="./mo-kan.html">Check refill costs</a> · <a href="./mo-kan.pdf">Print PDF</a></p>
@@ -136,6 +138,9 @@ function render() {
   if (sc === "uk") medEl.value = "uk";
   const d = DATA[medEl.value];
   const isUs = medEl.value !== "ca" && medEl.value !== "uk";
+  const displayFill = isUs && sc === "deductible";
+  document.getElementById("one-fill").hidden = !displayFill;
+  document.getElementById("one-fill-example").textContent = displayFill ? (medEl.value === "weg" ? "For 28 days of Wegovy pen 2.4 mg, the medicine is $349 at NovoCare. Ro Body charges $349 + $39 = $388 with the first month of care or $349 + $149 = $498 at monthly renewal, before extras." : "KwikPen example, separate from the vial and compounded options. For 28 days of Zepbound KwikPen 5 mg, the medicine is $399 at LillyDirect. Ro Body charges $399 + $39 = $438 with the first month of care or $399 + $149 = $548 at monthly renewal, before extras.") : "";
   const tax = isUs ? parseFloat(document.getElementById("tax").value || "0") : 0;
   const sixLow = d.low * 6;
   const sixMed = d.med * 6;
