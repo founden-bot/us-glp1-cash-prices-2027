@@ -1,5 +1,12 @@
 # US GLP-1 Self-Pay Cash Prices, 2027 Deductible Reset, Formulary Exclusions & Clinic Reference
 
+> **Updated Dec 31, 2026 for the January 1, 2027 Formulary & Deductible Rollover**
+> Facing a January 1 commercial/employer GLP-1 drop (Express Scripts NPF, CVS Caremark, OptumRx, BCBS Michigan/Louisiana, Comcast, NBCUniversal, Raytheon, Mass General Brigham, Assurant, Dentsu, Deloitte, RIT, County of San Luis Obispo, SEIU 32BJ District 36, Veradigm, Aristocrat) or a 2027 deductible reset?
+> - **Interactive January 1 Switch Plan (32 plans matched by dose & US state):** https://glpcompare.co/insurance/january-1-switch-plan?utm_source=github&utm_medium=open_data&utm_campaign=jan1_switch
+> - **Pay One Month at a Time (24 verified single-cycle clinics, zero membership or prepayment):** https://glpcompare.co/prices/pay-monthly?utm_source=github&utm_medium=open_data&utm_campaign=jan1_pay_monthly
+> - **Itemized Receipts, Superbills & Separate Billing for 2027 HSA/FSA ($3,500 FSA / $4,500-$9,000 HSA):** https://glpcompare.co/prices/itemized-receipts?utm_source=github&utm_medium=open_data&utm_campaign=jan1_receipts
+> - **2027 Employer & Commercial Exclusions Brief (Markdown):** [`2027-employer-glp1-exclusions.md`](./2027-employer-glp1-exclusions.md) · Live: https://glpcompare.co/ai/2027-employer-glp1-exclusions.md
+
 > **New Dec 31, 2026: Post-Intro GLP-1 Month-2 Renewal Price Jumps (95 Plans Across 71 US Clinics)**
 > Paid an introductory cash discount or first-month promo and facing your first full-price refill? Compare what you actually paid for Month 1 against your full Month-2 renewal bill, 12-month stay cost, cheaper same-clinic renewal plans, and flat no-jump switching clinics:
 > - **Interactive Stay-vs-Switch Renewal Check (enter the exact intro offer or dollar amount you paid):** https://glpcompare.co/second-payment?utm_source=github&utm_medium=open_data&utm_campaign=post_intro_renewal
