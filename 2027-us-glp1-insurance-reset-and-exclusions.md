@@ -4,11 +4,12 @@ Live source (updated daily from published plan policies and seller pages): https
 
 > Disclosure: Compounded semaglutide and compounded tirzepatide are prepared by state-licensed compounding pharmacies and are **NOT FDA-approved**.
 
-## Key January 1, 2027 Coverage & Tax-Advantaged Numbers (Verified Dec 31, 2026 for Jan 1, 2027)
+## Key January 1, 2027 Coverage & Tax-Advantaged Numbers (Verified January 1, 2027)
 
 - **2027 IRS Health FSA Limit:** $3,500 (full annual election available Day 1 of the plan year under IRS Pub. 969; $680 carryover cap)
 - **2027 IRS HSA Limits (Rev. Proc. 2026-24):** $4,500 self-only / $9,000 family
-- **FDA Brand Self-Pay on Jan 1, 2027:** LillyDirect Zepbound vials $299 (2.5 mg), $399 (5 mg), $449 (7.5-15 mg w/ 45-day refill); NovoCare Wegovy/Ozempic standard self-pay pen **$349/28 days** ($499 Ozempic 2 mg; $399 Wegovy HD 7.2 mg; Dec 31 $199 intro ended); Wegovy pill from $149/mo (1.5 mg) to $299/mo.
+- **FDA Brand Self-Pay on Jan 1, 2027:** LillyDirect Zepbound vials & KwikPen $199 (2.5 mg) / $299 (5 mg) for first 2 orders through Mar 31, 2027, then $299 / $399, and $449 (7.5-15 mg w/ 45-day refill); NovoCare Wegovy/Ozempic standard self-pay pen **$349/28 days** ($499 Ozempic 2 mg; $399 Wegovy HD 7.2 mg; Dec 31 $199 intro ended); Wegovy pill from $149/mo (1.5 mg) to $299/mo.
+- **Cigna ACA Individual & Family Exit (Effective Jan 1, 2027):** Cigna Healthcare no longer offers Individual and Family medical plans as of January 1, 2027 (employer plans are separate): https://glpcompare.co/insurance/cigna
 - **Medicare GLP-1 Bridge Program:** $50/fill (28 or 30 days) for eligible Part D enrollees on Wegovy, Foundayo, or Zepbound KwikPen through December 31, 2027: https://glpcompare.co/medicare-bridge-program
 
 **At the pharmacy after a deductible reset?** [Compare one fill with a clinic order](https://glpcompare.co/pharmacy-vs-clinic) · [Already have a prescription? Fill-only prices](https://glpcompare.co/prices/already-have-prescription)
@@ -74,3 +75,80 @@ Live source (updated daily from published plan policies and seller pages): https
 - Pay monthly (single-cycle billing, no 3-month prepayment): https://glpcompare.co/prices/pay-monthly
 - Maintenance-dose refill switcher: https://glpcompare.co/switch/maintenance-dose
 - Spanish insurance & state cash-pay hub: https://glpcompare.co/es/seguro
+
+## Verified Online Cash-Pay Clinics Side by Side (Medicine + Clinic Fee Totaled, Jan 1, 2027)
+
+Compare every verified FDA-approved cash clinic total (medicine plus monthly clinic fee) at https://glpcompare.co/lost-glp-1-insurance-coverage#clinics and https://glpcompare.co/insurance/glp-1-deductible-reset#clinics.
+
+#### Zepbound 10 mg (clinic + medicine totaled)
+
+Zepbound 10 mg without insurance, with the medicine and the online clinic added together, costs $449 a month at eDrugstore (care included), $468.99 at PlushCare (first visit $129 extra), $478 at Imbue Health, $478 at Lavender Sky Health, $518 at Forva Health, $548 at Found (on a 12-month plan), $548 at Sesame, and $598 at Ro. With a prescription of your own, LillyDirect sells Zepbound 10 mg alone for $449 per 28 days, or $699 when a refill comes more than 45 days after the last. Read Dec 31, 2026 to Jan 1, 2027 on each seller's own page.
+
+| Online clinic | Zepbound 10 mg | Care, each month | Together, each month |
+|---|---|---|---|
+| [eDrugstore](https://glpcompare.co/providers/edrugstore) | included | included | **$449** |
+| [PlushCare](https://glpcompare.co/providers/plushcare) | $449 | $19.99, first visit $129 extra | **$468.99** |
+| [Imbue Health](https://glpcompare.co/providers/imbue-health) | $449 | $29 | **$478** |
+| [Lavender Sky Health](https://glpcompare.co/providers/lavender-sky-health) | $449 | $29 | **$478** |
+| [Forva Health](https://glpcompare.co/providers/forva-health) | $449 | $69 | **$518** |
+| [Found](https://glpcompare.co/providers/found-health) | $449 | $99, 12-month plan | **$548** |
+| [Sesame](https://glpcompare.co/providers/sesame) | $449 | $99 | **$548** |
+| [Ro](https://glpcompare.co/providers/ro) | $449 | $149 | **$598** |
+
+#### Wegovy pen 2.4 mg (clinic + medicine totaled)
+
+Wegovy pen 2.4 mg without insurance, with the medicine and the online clinic added together, costs $373 a month at WeightWatchers (on a 12-month plan), $378 at Imbue Health, $378 at Lavender Sky Health, $398 at Sesame, $418 at Forva Health, $448 at Found (on a 12-month plan), $448 at Ro, and $599.99 at Maximus (care included). With a prescription of your own, NovoCare sells Wegovy pen 2.4 mg alone for $349 per 28 days. Before any fee, the Wegovy pen 2.4 mg itself is $299 a month at WeightWatchers, Sesame, and Ro, and $349 at NovoCare and the clinics that send the prescription there. Paying for 12 months of the Wegovy pen ahead brings WeightWatchers to $323 a month, its fee included. Read Dec 31, 2026 to Jan 1, 2027 on each seller's own page.
+
+| Online clinic | Wegovy pen 2.4 mg | Care, each month | Together, each month |
+|---|---|---|---|
+| [WeightWatchers](https://glpcompare.co/providers/weightwatchers) | $299 | $74, 12-month plan | **$373** |
+| [Imbue Health](https://glpcompare.co/providers/imbue-health) | $349 | $29 | **$378** |
+| [Lavender Sky Health](https://glpcompare.co/providers/lavender-sky-health) | $349 | $29 | **$378** |
+| [Sesame](https://glpcompare.co/providers/sesame) | $299 | $99 | **$398** |
+| [Forva Health](https://glpcompare.co/providers/forva-health) | $349 | $69 | **$418** |
+| [Found](https://glpcompare.co/providers/found-health) | $349 | $99, 12-month plan | **$448** |
+| [Ro](https://glpcompare.co/providers/ro) | $299 | $149 | **$448** |
+| [Maximus](https://glpcompare.co/providers/maximus) | included | included | **$599.99** |
+
+#### Wegovy pill 25 mg (clinic + medicine totaled)
+
+Wegovy pill 25 mg without insurance, with the medicine and the online clinic added together, costs $299 a month at eDrugstore (care included), $328 at Imbue Health, $328 at Lavender Sky Health, $348 at Body Good Studio, $368 at Forva Health, $398 at Found (on a 12-month plan), $398 at Sesame, $448 at Ro, and $499.99 at Maximus (care included). With a prescription of your own, NovoCare sells Wegovy pill 25 mg alone for $299 per 30 days. Read Dec 23, 2026 to Jan 1, 2027 on each seller's own page.
+
+| Online clinic | Wegovy pill 25 mg | Care, each month | Together, each month |
+|---|---|---|---|
+| [eDrugstore](https://glpcompare.co/providers/edrugstore) | included | included | **$299** |
+| [Imbue Health](https://glpcompare.co/providers/imbue-health) | $299 | $29 | **$328** |
+| [Lavender Sky Health](https://glpcompare.co/providers/lavender-sky-health) | $299 | $29 | **$328** |
+| [Body Good Studio](https://glpcompare.co/providers/body-good-studio) | $299 | $49 | **$348** |
+| [Forva Health](https://glpcompare.co/providers/forva-health) | $299 | $69 | **$368** |
+| [Found](https://glpcompare.co/providers/found-health) | $299 | $99, 12-month plan | **$398** |
+| [Sesame](https://glpcompare.co/providers/sesame) | $299 | $99 | **$398** |
+| [Ro](https://glpcompare.co/providers/ro) | $299 | $149 | **$448** |
+| [Maximus](https://glpcompare.co/providers/maximus) | included | included | **$499.99** |
+
+#### Foundayo pill 17.2 mg (clinic + medicine totaled)
+
+Foundayo pill 17.2 mg without insurance, with the medicine and the online clinic added together, costs $299 a month at eDrugstore (care included), $328 at Imbue Health, $348 at Body Good Studio, $368 at Forva Health, $398 at Found (on a 12-month plan), $398 at Sesame, $448 at Ro, and $499.99 at Maximus (care included). With a prescription of your own, LillyDirect sells Foundayo pill 17.2 mg alone for $299 per 30 days. Read Dec 27, 2026 to Jan 1, 2027 on each seller's own page.
+
+| Online clinic | Foundayo pill 17.2 mg | Care, each month | Together, each month |
+|---|---|---|---|
+| [eDrugstore](https://glpcompare.co/providers/edrugstore) | included | included | **$299** |
+| [Imbue Health](https://glpcompare.co/providers/imbue-health) | $299 | $29 | **$328** |
+| [Body Good Studio](https://glpcompare.co/providers/body-good-studio) | $299 | $49 | **$348** |
+| [Forva Health](https://glpcompare.co/providers/forva-health) | $299 | $69 | **$368** |
+| [Found](https://glpcompare.co/providers/found-health) | $299 | $99, 12-month plan | **$398** |
+| [Sesame](https://glpcompare.co/providers/sesame) | $299 | $99 | **$398** |
+| [Ro](https://glpcompare.co/providers/ro) | $299 | $149 | **$448** |
+| [Maximus](https://glpcompare.co/providers/maximus) | included | included | **$499.99** |
+
+#### Ozempic pen 1 mg (clinic + medicine totaled)
+
+Ozempic pen 1 mg without insurance, with the medicine and the online clinic added together, costs $398 a month at Sesame, $448 at Found (on a 12-month plan), $484 at Surna Health (shipping extra), $499 at Maven Clinic, and $599.99 at Maximus (care included). With a prescription of your own, NovoCare sells Ozempic pen 1 mg alone for $349 per 28 days. Before any fee, the Ozempic pen 1 mg itself is $299 a month at Sesame, and $349 at NovoCare and the clinics that send the prescription there. Read Dec 23, 2026 to Jan 1, 2027 on each seller's own page.
+
+| Online clinic | Ozempic pen 1 mg | Care, each month | Together, each month |
+|---|---|---|---|
+| [Sesame](https://glpcompare.co/providers/sesame) | $299 | $99 | **$398** |
+| [Found](https://glpcompare.co/providers/found-health) | $349 | $99, 12-month plan | **$448** |
+| [Surna Health](https://glpcompare.co/providers/surna-health) | $435 | $49, shipping extra | **$484** |
+| [Maven Clinic](https://glpcompare.co/providers/maven-clinic) | $349 | $150 | **$499** |
+| [Maximus](https://glpcompare.co/providers/maximus) | included | included | **$599.99** |
