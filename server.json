@@ -2,18 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.glpcompare/glp1-prices",
   "title": "GLPcompare: US GLP-1 cash prices",
-  "description": "US GLP-1 cash prices by dose & state, clinic intake fit, renewal jumps, and 2027 coverage rules.",
-  "version": "1.5.0",
+  "description": "US GLP-1 cash prices by dose and state, coverage gap costs, renewal terms and insurance policies.",
+  "version": "1.6.0",
   "websiteUrl": "https://glpcompare.co/partners",
-  "icons": [
-    {
-      "src": "https://glpcompare.co/brand/icon.svg",
-      "mimeType": "image/svg+xml",
-      "sizes": [
-        "any"
-      ]
-    }
-  ],
   "remotes": [
     {
       "type": "streamable-http",
