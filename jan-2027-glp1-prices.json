@@ -1370,6 +1370,18 @@
       "seller_page": "https://glpcompare.co/providers/lillydirect"
     },
     {
+      "brand": "Zepbound KwikPen via eDrugstore",
+      "brand_key": "zepbound",
+      "fda_approved": true,
+      "formulation": "injection",
+      "seller": "eDrugstore",
+      "published_price": "from $299/mo",
+      "checked_on": "2027-01-01",
+      "source_host": "eDrugstore's site",
+      "glpcompare_url": "https://glpcompare.co/prices/zepbound",
+      "seller_page": "https://glpcompare.co/providers/edrugstore"
+    },
+    {
       "brand": "Zepbound single-dose vials (5 mg)",
       "brand_key": "zepbound",
       "fda_approved": true,
@@ -1452,6 +1464,18 @@
       "source_host": "Sesame's site",
       "glpcompare_url": "https://glpcompare.co/prices/zepbound",
       "seller_page": "https://glpcompare.co/providers/sesame"
+    },
+    {
+      "brand": "Wegovy pill via eDrugstore",
+      "brand_key": "wegovy",
+      "fda_approved": true,
+      "formulation": "tablet",
+      "seller": "eDrugstore",
+      "published_price": "from $149/mo",
+      "checked_on": "2026-12-30",
+      "source_host": "eDrugstore's site",
+      "glpcompare_url": "https://glpcompare.co/prices/wegovy",
+      "seller_page": "https://glpcompare.co/providers/edrugstore"
     },
     {
       "brand": "Wegovy pill (oral semaglutide)",
@@ -1584,6 +1608,18 @@
       "source_host": "TrumpRx's site",
       "glpcompare_url": "https://glpcompare.co/prices/wegovy",
       "seller_page": "https://glpcompare.co/providers/trumprx"
+    },
+    {
+      "brand": "Foundayo via eDrugstore",
+      "brand_key": "foundayo",
+      "fda_approved": true,
+      "formulation": "tablet",
+      "seller": "eDrugstore",
+      "published_price": "from $149/mo",
+      "checked_on": "2027-01-02",
+      "source_host": "eDrugstore's site",
+      "glpcompare_url": "https://glpcompare.co/prices/foundayo",
+      "seller_page": "https://glpcompare.co/providers/edrugstore"
     },
     {
       "brand": "Foundayo (LillyDirect self-pay)",
@@ -2443,11 +2479,11 @@
         "lane": "fda-pill",
         "title": "FDA-approved oral pills",
         "fda_status": "FDA-approved",
-        "clinics_count": 11,
+        "clinics_count": 13,
         "lowest_30d_usd": 149,
         "lowest_6m_usd": 894,
-        "lowest_seller": "Amazon Pharmacy",
-        "lowest_price_text": "$149/30 days"
+        "lowest_seller": "eDrugstore",
+        "lowest_price_text": "from $149/mo"
       },
       {
         "lane": "compounded-oral",
