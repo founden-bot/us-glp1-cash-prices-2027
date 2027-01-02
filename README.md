@@ -149,3 +149,7 @@ Full daily CSV mirrors (CC BY 4.0):
 - **Curated Research Channel (Are.na):** [2027 US GLP-1 Cash Prices Channel](https://www.are.na/glpcompare-data/2027-us-glp-1-cash-prices-oral-pills-vs-injections-pay-monthly-clinics-glpcompare)
 - **A2A Agent Directory:** [GLPcompare on a2a.directory](https://a2a.directory/agents/glpcompare)
 - **MCP Discovery Registry:** Registered `https://glpcompare.co/api/mcp` on [mcpub.dev](https://mcpub.dev/)
+- **Long-Form Price Guide (Medium):** [2027 US GLP-1 Cash Prices: Oral Pills, Weekly Injections & Pay-Monthly Clinics](https://medium.com/@hello_40401/2027-us-glp-1-cash-prices-oral-pills-weekly-injections-pay-monthly-clinics-a6f58e4e8172)
+- **Fast Plain-Text Comparison Mirror (Rentry):** [2027 US GLP-1 Cash Prices Quick Sheet](https://rentry.co/us-glp1-cash-prices-jan-2027)
+- **Instant Reader Mirror (Telegraph):** [2027 US GLP-1 Cash Prices: Oral Pills vs Weekly Injections & Pay-Monthly Clinics](https://telegra.ph/2027-US-GLP-1-Cash-Prices-Oral-Pills-vs-Weekly-Injections--Pay-Monthly-Clinics-Verified-Jan-2-2027-01-02)
+- **Markdown Snapshot Mirror (dpaste):** [2027 US GLP-1 Cash-Pay Reference](https://dpaste.org/UugwB)
