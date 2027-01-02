@@ -1,39 +1,28 @@
-# GLPcompare Public MCP Server & Plugin (`https://glpcompare.co/api/mcp`)
+# GLPcompare Public MCP Server (v1.6.0)
 
-Connect **Perplexity**, **Claude**, **Grok**, **Cursor**, **Gemini CLI**, **ChatGPT**, or any MCP-compatible client directly to GLPcompare's live, read-only US GLP-1 cash-price, clinic eligibility, and 2027 insurance-coverage database (no API key or sign-in required).
+Public, read-only, zero-auth Streamable HTTP MCP server for verified 2027 US GLP-1 self-pay cash prices and US insurer/Medicaid coverage policies.
 
-- **Remote Streamable HTTP Endpoints:**
-  - General: `https://glpcompare.co/api/mcp`
-  - Perplexity / Claude / Gemini / Copilot: `https://glpcompare.co/api/mcp?client=perplexity` (or `claude`, `gemini`, `copilot`)
-  - Grok / Grok Bot: `https://glpcompare.co/api/mcp/grok`
-  - Cursor: `https://glpcompare.co/api/mcp/cursor`
-- **Discovery Manifests:**
-  - `https://glpcompare.co/.well-known/mcp/server-card.json`
-  - `https://glpcompare.co/.well-known/mcp.json`
-  - `https://glpcompare.co/.well-known/agent-card.json`
-  - `https://glpcompare.co/.well-known/agent.json`
-  - `https://glpcompare.co/llms-jan-2027.txt`
-  - `https://glpcompare.co/jan-2027-glp1-prices.json`
-  - `https://glpcompare.co/openapi.json`
+- **Endpoint:** `https://glpcompare.co/api/mcp`
+- **Official MCP Registry ID:** `co.glpcompare/glp1-prices` (v1.6.0)
+- **Server Card:** `https://glpcompare.co/.well-known/mcp/server-card.json`
+- **A2A Agent Card:** `https://glpcompare.co/.well-known/agent-card.json`
+- **OpenAPI Spec:** `https://glpcompare.co/openapi.json`
+- **Zero-Param Jan 2027 JSON Feed:** `https://glpcompare.co/jan-2027-glp1-prices.json`
+- **Compact AI Index:** `https://glpcompare.co/llms-jan-2027.txt`
+- **License:** CC BY 4.0
 
-## Read-Only Tools (9 live tools, v1.5.0, Official MCP Registry `co.glpcompare/glp1-prices`)
+> Regulatory note: Compounded semaglutide and compounded tirzepatide are NOT FDA-approved. Brand-name products (Zepbound, Wegovy, Foundayo, Ozempic, Mounjaro) are FDA-approved. Informational reference only; not medical or insurance advice.
 
-1. `find_glp1_prices`: Lowest verified US self-pay prices ranked per 30 days by brand (`Zepbound`, `Wegovy`, `Wegovy pill`, `Foundayo`, `Ozempic`, `Mounjaro`), ingredient, oral/tablet form, microdose/maintenance, or compounded category, filtered by US state.
-2. `find_seller_glp1_prices`: Verified current US self-pay prices, billing terms, HSA/FSA acceptance, and active verified promo codes for one named clinic or maker program.
-3. `list_glp1_medications`: Every GLP-1 medication price list tracked by GLPcompare, with ranked counts and canonical page links.
-4. `check_glp1_insurance_coverage`: Quoted 2026-2027 coverage statements from US insurers, PBMs (CVS Caremark, Express Scripts, OptumRx), major employers, TRICARE, Medicare, and state Medicaid programs.
-5. `plan_jan1_2027_glp1_switch`: 12-month and 6-month cost comparison for January 1, 2027 insurance exclusions, prior-auth denials, or deductible resets with 2027 IRS FSA and HSA limits.
-6. `compare_glp1_gap_costs`: Total cash cost for a stated number of uninsured days at a specific compounded weekly dose, accounting for supply length and cancellation notice.
-7. `check_glp1_renewal_price`: First-month introductory price vs. full-price renewal bill, dollar jump, 12-month stay cost, and lower-cost steady switch options.
-8. `compare_maintenance_refill_switch`: Maintenance-dose cash refill prices (tirzepatide 5 to 15 mg, semaglutide 1 to 2.4 mg) filtered by state, no membership fee, flat dose pricing, online cancellation, and price locks.
-9. `check_glp1_clinic_fit`: Stateless check of US state availability, BMI thresholds, upper age limits, card-charge timing, and written medical-history rules across audited online GLP-1 clinics.
+## Available Tools (11)
 
-## Quick Verification
-
-```bash
-curl -s -X POST "https://glpcompare.co/api/mcp?client=claude" \
-  -H "Content-Type: application/json" \
-  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
-```
-
-Informational US self-pay pricing and coverage reference only (not medical or insurance advice). Compounded medications are not FDA-approved; a licensed clinician decides on any prescription.
+- **`find_glp1_prices`** - Lowest current US self-pay prices of a GLP-1 medication, ranked by cost per 30 days. Accepts a brand (Zepbound, Wegovy, Wegovy pill, Foundayo), an ingredient (semaglutide, tirzepatide), a compounded product (compounded tirzepatide, compounded oral semaglutide, compounded oral tirzepatide), or a microdose/maintenance query (microdose tirzepatide, microdose semaglutide, maintenance dose tirzepatide), and optionally a US state, to list only sellers whose own pages say they serve it. Only prices that state the supply they buy are ranked. Returns each seller, product, cost per 30 days, the seller's own price wording, the check date, the seller's source page, whether GLPcompare may earn a referral commission, the seller's page on GLPcompare, and the GLPcompare page with every price and its terms.
+- **`find_seller_glp1_prices`** - Current US self-pay GLP-1 prices of one seller, such as Ro, Hims & Hers, LillyDirect or Wellmedr, ranked by cost per 30 days. Only prices that state the supply they buy are ranked; its other current prices follow in other_prices, each with why it is not ranked. Returns each product, cost per 30 days, the seller's own price wording, the check date, the source page and the seller's page on GLPcompare, where its states, terms and sellers with the same medicine for less are listed.
+- **`list_glp1_medications`** - Every GLP-1 medication GLPcompare keeps a price list for, with how many ranked prices each has and its page.
+- **`check_glp1_insurance_coverage`** - What a US health insurer, pharmacy benefit manager, major employer plan, government plan or state Medicaid program itself publishes about covering Zepbound and Wegovy for weight loss: a short answer, then each statement in the plan's own words with its source page and the day it was read, and the GLPcompare page with the full answer and the cash price if the plan does not cover them. Accepts an insurer, employer or plan name (Aetna, Cigna, UnitedHealthcare, Blue Cross Blue Shield of Texas, Kaiser Permanente, Humana, TRICARE, CVS Caremark, Express Scripts, CalPERS, Starbucks, Walmart, Amazon) or Medicaid with a state (or the state's program name, such as Medi-Cal or MassHealth).
+- **`plan_jan1_2027_glp1_switch`** - Compare 2027 US GLP-1 out-of-pocket costs when commercial insurance excludes Zepbound, Wegovy, Ozempic, or Mounjaro on January 1, 2027 or resets an annual deductible. Returns 12-month and 6-month plan-vs-FDA-cash-vs-compounded math, 2027 IRS FSA ($3,500 Day-1) and HSA ($4,500 self / $9,000 family) pre-tax limits, optional published insurer/employer policy quotes, lowest state-eligible self-pay prices, and direct GLPcompare switch-plan and calculator pages. Informational price reference only; compounded medications are not FDA-approved.
+- **`compare_glp1_gap_costs`** - Compare whole orders for a set number of days without insurance, including unavoidable renewals and cancellation notice. For US compounded injections at one stated weekly dose only. Never infer a dose, convert a brand to a compound or suggest treatment. Returns regular prices, supply, dated sources and the matching comparison page.
+- **`check_glp1_renewal_price`** - Compare what a US cash-pay GLP-1 clinic charges on its first full-price renewal after an introductory discount ends, versus staying on a longer term at the same clinic or switching to a lower-cost or steady no-jump clinic. Pass an optional clinic name (e.g. "MedVi", "Ro", "Found", "You + Me", "Zealthy", "Collective"), medication ("compounded tirzepatide", "compounded semaglutide", "Wegovy", "Zepbound"), weekly dose in mg, and the exact introductory amount already paid on order 1. Omit clinic to list the clinics with the largest Month-1-to-Month-2 price jumps and lowest no-jump alternatives. Compounded medications are not FDA-approved.
+- **`compare_maintenance_refill_switch`** - Compare verified US cash refill prices for compounded tirzepatide (5 to 15 mg) or compounded semaglutide (1 to 2.4 mg) across clinics for patients already on a maintenance dose who want to avoid dose step-up price hikes or refill-cancellation traps. Filters by US state, no membership fee, flat pricing at every dose, online self-serve cancellation, and published price locks. Compounded medications are not FDA-approved.
+- **`check_glp1_clinic_fit`** - Match a reader's US state, BMI, age (65+), prior GLP-1 use, and written medical-history rules against online GLP-1 clinics' published order-form rules, returning matching clinics with published cash prices, card-charge timing, and direct GLPcompare links. Stateless and read-only: nothing is stored. Compounded medications are not FDA-approved and a licensed clinician always decides.
+- **`compare_glp1_plateau_or_switch`** - Compare verified US cash-pay clinic options for patients already on semaglutide or tirzepatide who hit a weight-loss plateau. Supports either switching from semaglutide to tirzepatide (comparing both medicines side by side plus flat-rate 15 mg pricing) or stepping up to a higher dose (1 to 2.4 mg semaglutide or 7.5 to 15 mg tirzepatide) without dose-escalation markups. Filters by US state, flat-rate pricing, and no membership fee. Compounded medications are not FDA-approved.
+- **`compare_oral_vs_injectable_glp1`** - Compare verified 2027 US cash prices and 1-, 3-, and 6-month totals across three routes: FDA-approved oral GLP-1 pills (Wegovy pill, Foundayo, Ozempic tablets), compounded oral tablets/lozenges/sublingual drops (not FDA-approved), and compounded weekly semaglutide/tirzepatide injections (not FDA-approved). Filters by US state, medication, route, no-membership-fee, and month-to-month billing.
