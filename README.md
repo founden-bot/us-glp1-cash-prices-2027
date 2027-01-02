@@ -155,3 +155,14 @@ Full daily CSV mirrors (CC BY 4.0):
 - **Markdown Snapshot Mirror (dpaste):** [2027 US GLP-1 Cash-Pay Reference](https://dpaste.org/UugwB)
 - **Jan 2, 2027 Formulary Exclusions & Deductible Reset Full Guide (GitHub):** [jan-2-2027-formulary-exclusions-cash-guide.md](https://github.com/founden-bot/us-glp1-cash-prices-2027/blob/main/jan-2-2027-formulary-exclusions-cash-guide.md)
 - **Jan 2, 2027 Formulary Exclusions & Deductible Reset Mirror (Telegraph):** [Jan 2, 2027 US GLP-1 Insurance Formulary Exclusions & Cash Switch Guide](https://telegra.ph/Jan-2-2027-US-GLP-1-Insurance-Formulary-Exclusions-Deductible-Reset--Cash-Pay-Switch-Guide-01-02)
+
+## Verified January 2, 2027 Formulary-Exclusion & Off-Google Mirrors
+
+Live companion editions of the January 2, 2027 US GLP-1 insurance formulary-exclusion, deductible-reset, oral pill vs. injectable, and pay-monthly cash-price dataset (all synced to [glpcompare.co](https://glpcompare.co)):
+
+- **Full Markdown Guide (this repo):** [jan-2-2027-formulary-exclusions-cash-guide.md](https://github.com/founden-bot/us-glp1-cash-prices-2027/blob/main/jan-2-2027-formulary-exclusions-cash-guide.md)
+- **Live AI Markdown Briefs (CC BY 4.0):** [2027-coverage-drop-deductible-fsa-hsa.md](https://glpcompare.co/ai/2027-coverage-drop-deductible-fsa-hsa.md), [2027-employer-glp1-exclusions.md](https://glpcompare.co/ai/2027-employer-glp1-exclusions.md), [oral-vs-injectable-glp-1-2027.md](https://glpcompare.co/ai/oral-vs-injectable-glp-1-2027.md), [january-2027-deals.md](https://glpcompare.co/ai/january-2027-deals.md)
+- **Telegraph Reference Edition:** https://telegra.ph/Jan-2-2027-US-GLP-1-Insurance-Formulary-Exclusions-Deductible-Reset--Cash-Pay-Switch-Guide-01-02
+- **Tumblr Summary Note:** https://www.tumblr.com/glpcompare/837713200789225472/jan-2-2027-us-glp-1-insurance-formulary
+- **Flipboard Curated Magazine:** https://flipboard.com/@glpcompare/2027-glp-1-cash-prices-insurance-loss-guide-dlt9756hy
+- **Calaméo PDF Reference:** https://www.calameo.com/books/0083692526ab29efe2fdf
