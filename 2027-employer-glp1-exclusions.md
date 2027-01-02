@@ -53,4 +53,6 @@ For a separate program, get its price including any fees first. If authorization
 If the plan confirms an exclusion, choose the current injection, then set the prescribed dose and the state where you need service. Compare the first payment and renewals for the same period.
 - Wegovy injection: https://glpcompare.co/insurance/january-1-switch-plan?plan=employer-drop&med=wegovy
 - Zepbound injection: https://glpcompare.co/insurance/january-1-switch-plan?plan=employer-drop&med=zepbound
+- Comparing oral GLP-1 pills vs weekly injections: https://glpcompare.co/prices/pills/oral-vs-injectable
+- True pay-monthly billing (no multi-month upfront charge): https://glpcompare.co/prices/pay-monthly
 Compounded medicines are NOT FDA-approved. Discuss any treatment change with your prescriber.
