@@ -141,3 +141,11 @@ Full daily CSV mirrors (CC BY 4.0):
 - **2027 Insurance Coverage & Formulary Changes:** https://glpcompare.co/insurance/glp-1-coverage-2027
 - **Medicare GLP-1 Bridge Program ($50/mo copay rules):** https://glpcompare.co/medicare-bridge-program
 - **Current GLP-1 Promo Codes & Verified Deals:** https://glpcompare.co/prices/deals
+
+## January 2, 2027 Public Guides, Mirrors & Agent Discovery
+
+- **Interactive Web Guide (Notion):** [2027 US GLP-1 Cash Prices: Oral Pills vs Weekly Injections & Pay-Monthly Clinics](https://romantic-element-047.notion.site/2027-US-GLP-1-Cash-Prices-Oral-Pills-vs-Weekly-Injections-Pay-Monthly-Clinics-GLPcompare-449167ac8ac6802c888cdf7f3f38151b)
+- **2-Page Printable PDF Guide (Calaméo):** [2027 US GLP-1 Cash Prices: Oral Pills vs Weekly Injections & Pay-Monthly Clinics (PDF)](https://www.calameo.com/read/0083692526ab29efe2fdf)
+- **Curated Research Channel (Are.na):** [2027 US GLP-1 Cash Prices Channel](https://www.are.na/glpcompare-data/2027-us-glp-1-cash-prices-oral-pills-vs-injections-pay-monthly-clinics-glpcompare)
+- **A2A Agent Directory:** [GLPcompare on a2a.directory](https://a2a.directory/agents/glpcompare)
+- **MCP Discovery Registry:** Registered `https://glpcompare.co/api/mcp` on [mcpub.dev](https://mcpub.dev/)
