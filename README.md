@@ -153,3 +153,5 @@ Full daily CSV mirrors (CC BY 4.0):
 - **Fast Plain-Text Comparison Mirror (Rentry):** [2027 US GLP-1 Cash Prices Quick Sheet](https://rentry.co/us-glp1-cash-prices-jan-2027)
 - **Instant Reader Mirror (Telegraph):** [2027 US GLP-1 Cash Prices: Oral Pills vs Weekly Injections & Pay-Monthly Clinics](https://telegra.ph/2027-US-GLP-1-Cash-Prices-Oral-Pills-vs-Weekly-Injections--Pay-Monthly-Clinics-Verified-Jan-2-2027-01-02)
 - **Markdown Snapshot Mirror (dpaste):** [2027 US GLP-1 Cash-Pay Reference](https://dpaste.org/UugwB)
+- **Jan 2, 2027 Formulary Exclusions & Deductible Reset Full Guide (GitHub):** [jan-2-2027-formulary-exclusions-cash-guide.md](https://github.com/founden-bot/us-glp1-cash-prices-2027/blob/main/jan-2-2027-formulary-exclusions-cash-guide.md)
+- **Jan 2, 2027 Formulary Exclusions & Deductible Reset Mirror (Telegraph):** [Jan 2, 2027 US GLP-1 Insurance Formulary Exclusions & Cash Switch Guide](https://telegra.ph/Jan-2-2027-US-GLP-1-Insurance-Formulary-Exclusions-Deductible-Reset--Cash-Pay-Switch-Guide-01-02)
